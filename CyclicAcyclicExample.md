@@ -21,6 +21,6 @@ Create a Header MyRepository.h with the following definitions.
     using Repository = CAR::Repository
     <
       VisitorFramework::EmptyLoggingPolicy, // logs nothing
-      BaseKind::Abstract,
-      typelist
+      BaseKind::Abstract, // no default methods
+      typelist // the types you want to visit
     >;
