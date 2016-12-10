@@ -3,13 +3,17 @@ No matter whether you want to switch between Cyclic and Acyclic or not, you have
 
 ## Defining which Elements to visit
 see also DemoApplication VisitorApplication/src/SwitchCyclicAcyclicRepository.h
+Create a Header MyRepository.h with the following definitions.
 
-just define a List of Types you want to visit:
+### just define a List of Types you want to visit:
     
+    #include<visitor/cyclic/Repository.h>
+    #include<visitor/acyclic/Repository.h>
+
     class E1; class E2;
     using typelist = VisitorFramework::Typelist<E1, E2>;
 
-and define a Repository:
+### and define a Repository:
 
     //shortcut for a long namespace
     namespace CAR = VisitorFramework::Cyclic;
