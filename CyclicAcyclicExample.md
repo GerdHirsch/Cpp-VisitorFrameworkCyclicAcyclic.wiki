@@ -24,3 +24,14 @@ Create a Header MyRepository.h with the following definitions.
       BaseKind::Abstract, // no default methods
       typelist // the types you want to visit
     >;
+
+## Defining Visitables
+see also SwitchCyclicAcyclicVisitables.h
+
+    #include "MyRepository.h"
+    class E1 : public Repository::VisitableImpl<E1>
+    {
+    public:
+	std::string toString() const { return "E1"; }
+    };
+    
