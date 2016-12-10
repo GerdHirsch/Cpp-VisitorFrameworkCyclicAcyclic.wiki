@@ -7,7 +7,7 @@ see also DemoApplication VisitorApplication/src/SwitchCyclicAcyclicRepository.h
 just define a List of Types you want to visit:
     
     class E1; class E2;
-    using typelist = Typelist<E1, E2>;
+    using typelist = VisitorFramework::Typelist<E1, E2>;
 
 and define a Repository:
 
