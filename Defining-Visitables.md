@@ -1,4 +1,3 @@
-## Defining Visitables
 see also SwitchCyclicAcyclicVisitables.h 
 
     #include "MyRepository.h"
