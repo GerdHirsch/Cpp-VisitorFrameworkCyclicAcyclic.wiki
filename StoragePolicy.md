@@ -1,0 +1,29 @@
+Non visitable types can be adapted by an adapter. There many ways to manage these objects. With a StoragePolicy, the user is able to define it's own way. The VisitorFramework provides two StoragePolicies in header StoragePolicies.h.
+
+    namespace VisitorFramework{
+    template<class Adaptee>
+    struct StorageByReference{
+        using StorageType = Adaptee&;
+        using ReturnType = Adaptee*;
+        using ConstReturnType = Adaptee const*;
+
+        StorageByReference(StorageType adaptee):adaptee(adaptee){}
+
+        ReturnType get(){ return &adaptee; }
+        ConstReturnType get() const { return &adaptee; }
+    protected:
+        StorageType adaptee;
+    };
+    template<class Adaptee>
+    struct StorageByWeakpointer{
+        using StorageType = std::weak_ptr<Adaptee>;
+        using ReturnType = std::shared_ptr<Adaptee>;
+        using ConstReturnType = std::shared_ptr<Adaptee const>;
+
+        StorageByWeakpointer(StorageType adaptee):adaptee(adaptee){}
+        ReturnType get(){ return adaptee.lock(); }
+        ConstReturnType get() const { return adaptee.lock(); }
+    protected:
+        StorageType adaptee;
+    };
+    }
