@@ -10,7 +10,7 @@ Create a Header for each Type you want to make visitable, and let it inherit fro
         void operation() {...}
         std::string toString() const { return "E1"; }
     };
-Types that don´t inherit from your Repository, like `NonVisitable` below can be adapted by an [Adapter](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitable-Adapters).
+Types that don't inherit from your Repository, like `NonVisitable` below can be adapted by an [Adapter](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitable-Adapters).
 
     class NonVisitable{
     public:
