@@ -1,3 +1,5 @@
+[next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitors)
+
 see also SwitchCyclicAcyclicVisitables.h 
 
     #include "MyRepository.h"
@@ -7,4 +9,5 @@ see also SwitchCyclicAcyclicVisitables.h
         void operation() {...}
 	std::string toString() const { return "E1"; }
     };
-    
+  
+[next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitors)  
