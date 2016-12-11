@@ -21,6 +21,9 @@ with the types you want to visit:
     //	std::cout << toString() << "::visit(" << v.toString() << ")" << std::endl;
     //}
     };
+
+If you use an acyclic Visitor, your Visitor inherits only the VisitorInterfaces of the specified types in the list.
+
 If you specify `BaseKind::Default` in the 
 [Repository](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-which-Types-to-visit),
 you don't have to provide a `visit(..)` method for
