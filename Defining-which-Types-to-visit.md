@@ -1,4 +1,4 @@
-[next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitables)
+[Defining Visitables](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitables)
 
 Create a Header MyRepository.h with the following definitions.
 
@@ -26,4 +26,4 @@ switch betwenn cyclic and acyclic by exchanging `namespace CAR = `
 
 see also DemoApplication VisitorApplication/src/SwitchCyclicAcyclicRepository.h
 
-[next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitables)
+[Defining Visitables](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitables)
