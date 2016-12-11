@@ -13,4 +13,4 @@ There are some `DefaultPolicies` defined in DefaultPolicy.h
     };
     struct StdOutLoggingPolicy{ /* method signatures as above */ };
     }
-you can define your own DefaultPolicy and delegate the function calls to Element specific Functions.
+You can define your own DefaultPolicy and delegate the function calls to Element specific Functions.
