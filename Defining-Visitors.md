@@ -25,7 +25,8 @@ with the types you want to visit:
 If you use an acyclic Visitor, your Visitor inherits only the VisitorInterfaces of the specified types in the list
 of `Repository::visits<...>`.
 
-If you use an cyclic Visitor, the types in the list are just ignored, cause cyclic visitors have a common base class.
+If you use an cyclic Visitor, the types in the list are just ignored, cause cyclic visitors have a common base class,
+with visit method for each element to be visited, either abstract or with a default implementation.
 
 If you specify [`BaseKind::Default`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/BaseKind) 
 in the 
