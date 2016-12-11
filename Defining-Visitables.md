@@ -1,7 +1,7 @@
 [next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitors)
 
 Create a Header for each Type you want to make visitable, and let it inherit from
-`Repository::Visitable<..>`.
+`Repository::VisitableImpl<..>`.
 
     #include "MyRepository.h"
     class E1 : public Repository::VisitableImpl<E1>
