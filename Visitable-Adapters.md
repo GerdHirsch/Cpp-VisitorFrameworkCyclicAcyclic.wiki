@@ -24,7 +24,6 @@ There are two kinds of Adapters predefined in the `Repository` for convenience, 
     visitables.push_back(SharedPointer(new AdapterWeak<NonVisitable>(pNV)));
     ...
     demoRunVisitor(visitor, visitables);
-see also: [Application](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Application) and
-demoSwitchCyclicAcyclic.cpp
-
-[demoRunVisitors](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Run-Visitors)
+see also: [Application](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Application),
+demoSwitchCyclicAcyclic.cpp  and 
+[`demoRunVisitors`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Run-Visitors)
