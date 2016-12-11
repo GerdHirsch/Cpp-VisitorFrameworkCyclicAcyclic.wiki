@@ -7,11 +7,12 @@ see also SwitchCyclicAcyclicVisitables.h
     {
     public:
         void operation() {...}
-	std::string toString() const { return "E1"; }
+        std::string toString() const { return "E1"; }
     };
 
     class NonVisitable{
     public:
+        int someOperation(){...}
         std::string toString() const { return "NonVisitable"; }
     };
   
