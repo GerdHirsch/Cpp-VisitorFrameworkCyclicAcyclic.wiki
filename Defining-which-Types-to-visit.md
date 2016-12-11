@@ -26,7 +26,7 @@ switch betwenn cyclic and acyclic by exchanging `namespace CAR = `.
 
 With `BaseKind::Default`, a default method is generated which uses
 the specified DefaultPolicy. This is useful if you want to extend the list of 
-types to be visited.
+types to be visited without changing all Visitors!
 
 You can also specifiy the list of types as an argument instead of `typelist`.
 
