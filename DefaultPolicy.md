@@ -1,5 +1,5 @@
 If you've choosen `BaseKind::Default`, the `DefaultPolicy` is used to implement the
-default methods for `visit(..)`
+default methods for `visit(..)`.
 There are some `DefaultPolicies` defined in DefaultPolicy.h
 
     namespace VisitorFramework{
