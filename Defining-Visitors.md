@@ -12,7 +12,8 @@ you want to visit to inherit from:
 	void visit(NonVisitable& v) {
             std::cout << toString() << "::visit(" << v.toString() << ")" << std::endl;
         }
-        //void visit(E2& v) {
-        //	std::cout << toString() << "::visit(" << v.toString() << ")" << std::endl;
-        //}
+    //void visit(E2& v) {
+    //	std::cout << toString() << "::visit(" << v.toString() << ")" << std::endl;
+    //}
     };
+If you specify `BaseKind::Default` in the Repository, you don´have to provide 
