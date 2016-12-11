@@ -1,10 +1,13 @@
 Types that don't inherit from your `Repository::VisitableImpl<..>`, like 
 [`NonVisitable`] (https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitables), 
 can be adapted by an Adapter.
-There are two kinds of Adapters predefined in the `Repository` for convenience, but you can also specify your own
+There are two kinds of Adapters predefined in the 
+[`Repository`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-which-Types-to-visit)
+for convenience, but you can also specify your own
 [`StoragePolicy`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/StoragePolicy).
 
     #include "NonVisitable.h"
+    #include "MyRepository.h"
 
     // example for userdefined StoragePolicy
     template<class Adaptee> 
