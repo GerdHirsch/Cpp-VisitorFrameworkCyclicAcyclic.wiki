@@ -21,7 +21,9 @@ with the types you want to visit:
     //	std::cout << toString() << "::visit(" << v.toString() << ")" << std::endl;
     //}
     };
-If you specify `BaseKind::Default` in the Repository, you don´t have to provide a `visit(..)` method for
+If you specify `BaseKind::Default` in the 
+[Repository](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-which-Types-to-visit),
+you don't have to provide a `visit(..)` method for
 all Types in the `typelist`, but only for Types you realy want to visit. The Framework provides a default `visit(..)` method that uses the specified DefaultPolicy.
 
 [next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Application)
