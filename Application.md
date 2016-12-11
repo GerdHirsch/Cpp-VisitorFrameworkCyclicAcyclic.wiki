@@ -16,4 +16,6 @@ see also DemoSwitchCyclicAcyclic.cpp
 
         demoRunVisitor(visitor, visitables);
     }
+see also [demoRunVisitor](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Run-Visitors)
+
 [next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitable-Adapters)
