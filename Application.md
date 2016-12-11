@@ -1,6 +1,6 @@
 [next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitable-Adapters)
 
-The Application defines some aliasee für `SharedPointer` and `Visitables`, 
+The Application defines some aliases für `SharedPointer` and `Visitables`, 
 defines some objects and runs the visitor against the visitables in the container.
  
     using SharedPointer = std::shared_ptr<Repository::Visitable>;
