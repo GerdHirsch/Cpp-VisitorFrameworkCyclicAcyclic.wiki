@@ -1,7 +1,7 @@
 Types that don´t inherit from your `Repository::VisitableImpl<..>`, like `NonVisitable` below,
 can be adapted by an Adapter.
 There are two kinds of Adapters predefined in the `Repository` for convenience, but you can also specify your own
-`StoragePolicy`.
+[`StoragePolicy`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/StoragePolicy).
 
     #include "NonVisitable.h"
 
