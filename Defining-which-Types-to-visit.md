@@ -24,7 +24,7 @@ Create a Header MyRepository.h with the following definitions:
     >;
 switch betwenn cyclic and acyclic by exchanging `namespace CAR = `.
 
-With `BaseKind::Default`, a default method is generated which uses
+With `BaseKind::Default`, a default method for `visit(..)` is generated which uses
 the specified DefaultPolicy. This is useful if you want to extend the list of 
 types to be visited without changing all Visitors!
 
