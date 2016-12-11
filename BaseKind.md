@@ -14,5 +14,6 @@ the specified DefaultPolicy. This is useful if you want to extend the list of
 types to be visited without changing all Visitors!
 
 With `BaseKind::Abstract`, the visit methods will be pure virtual functions:
+
 `void visit(Elementtype&) = 0;`
 If your Visitor classes don't provide for all element types a visit methode, they will be abstract classes.
