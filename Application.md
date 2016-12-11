@@ -1,9 +1,9 @@
 see DemoSwitchCyclicAcyclic.cpp
 
     using Visitable = Repository::Visitable;
-
     using SharedPointer = std::shared_ptr<Visitable>;
     using Visitables = std::vector<SharedPointer>;
+
     void demoSwitchCyclicAcyclic(){
         Visitables visitables;
 
