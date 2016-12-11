@@ -13,5 +13,5 @@ There are some `DefaultPolicies` defined in DefaultPolicy.h
     };
     struct StdOutLoggingPolicy{ /* method signatures as above */ };
     }
-`logNotVisited` is called in the case, if a visitor don't implement a visit method with the appropriate signature.
+`logNotVisited` is called in the case, if a visitor don't implement a visit method with the matching signature.
 You can define your own DefaultPolicy and delegate the function calls to Element specific Functions.
