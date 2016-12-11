@@ -8,7 +8,7 @@ There are two kinds of Adapters predefined in the `Repository` for convenience, 
 
     template<class Adaptee>
     using MyAdapter = 
-        Repository::VisitableAdapter<Adaptee, VisitorFramework::StorageByWeakPointer<Adaptee>>;
+        Repository::VisitableAdapter<Adaptee, VisitorFramework::StorageByWeakpointer<Adaptee>>;
 
     template<class Adaptee>
     using AdapterWeak = Repository::AdapterByWeakpointer<Adaptee>;
