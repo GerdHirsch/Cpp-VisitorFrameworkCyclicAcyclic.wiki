@@ -22,7 +22,8 @@ with the types you want to visit:
     //}
     };
 
-If you use an acyclic Visitor, your Visitor inherits only the VisitorInterfaces of the specified types in the list.
+If you use an acyclic Visitor, your Visitor inherits only the VisitorInterfaces of the specified types in the list
+of `Repository::visits<...>`.
 
 If you specify [`BaseKind::Default`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/BaseKind) 
 in the 
