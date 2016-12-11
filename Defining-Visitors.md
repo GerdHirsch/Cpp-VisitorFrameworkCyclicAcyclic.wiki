@@ -26,7 +26,7 @@ If you use an acyclic Visitor, your Visitor inherits only the VisitorInterfaces 
 
 If you specify [`BaseKind::Default`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/BaseKind) 
 in the 
-[Repository](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-which-Types-to-visit),
+[`Repository`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-which-Types-to-visit),
 you don't have to provide a `visit(..)` method for
 all Types in the `typelist`, but only for Types you realy want to visit. The Framework provides a default `visit(..)` method that uses the specified DefaultPolicy.
 
