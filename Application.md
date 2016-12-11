@@ -1,3 +1,5 @@
+[next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitable-Adapters)
+
 see DemoSwitchCyclicAcyclic.cpp
 
     using SharedPointer = std::shared_ptr<Repository::Visitable>;
@@ -14,3 +16,4 @@ see DemoSwitchCyclicAcyclic.cpp
 
         demoRunVisitor(visitor, visitables);
     }
+[next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitable-Adapters)
