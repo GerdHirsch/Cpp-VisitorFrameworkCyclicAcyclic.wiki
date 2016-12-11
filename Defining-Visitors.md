@@ -3,6 +3,8 @@
 Either you can use `visits<typelist>`or specify a list of types `visits<E1, E2, NonVisitable>`
 you want to visit to inherit from:
 
+    #include "MyRepository.h"
+
     class DemoVisitor : public Repository::visits<typelist>{
     //class DemoVisitor : public Repository::visits<E1, NonVisitable>{
     public:
