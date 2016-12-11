@@ -27,3 +27,4 @@ Non visitable types can be adapted by an adapter. There are many ways to manage 
         StorageType adaptee;
     };
     }
+If you want to provide your own StoragePolicy, it must define appropriate types and operations for the Adapters. 
