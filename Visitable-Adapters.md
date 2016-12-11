@@ -13,14 +13,15 @@ There are two kinds of Adapters predefined in the `Repository` for convenience, 
     // example for convenience Adapters
     template<class Adaptee>
     using AdapterWeak = Repository::AdapterByWeakpointer<Adaptee>;
+
     template<class Adaptee>
     using AdapterReference = Repository::AdapterByReference<Adaptee>;
     ...
     NonVisitable nv;
     auto pNV = std::make_shared<NonVisitable>();
     ...
-    visitables.push_back(SharedPointer(new AdapterWeak<NonVisitable>(pNV)));
     visitables.push_back(SharedPointer(new AdapterReference<NonVisitable>(nv)));
+    visitables.push_back(SharedPointer(new AdapterWeak<NonVisitable>(pNV)));
     ...
     demoRunVisitor(visitor, visitables);
 see also: [Application](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Application) and
