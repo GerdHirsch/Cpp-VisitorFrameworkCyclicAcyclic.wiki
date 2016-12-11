@@ -31,7 +31,7 @@ switch betwenn cyclic and acyclic by exchanging `namespace CAR = `.
 
 see also [BaseKind](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/BaseKind)
 
-You can also specifiy the list of types as an argument instead of `typelist`.
+You can also specifiy a comma separated list of types as an argument instead of `typelist`.
 
 see also DemoApplication VisitorApplication/src/SwitchCyclicAcyclicRepository.h
 
