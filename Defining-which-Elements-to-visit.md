@@ -7,8 +7,8 @@ Create a Header MyRepository.h with the following definitions.
     #include<visitor/cyclic/Repository.h>
     #include<visitor/acyclic/Repository.h>
 
-    class E1; class E2;
-    using typelist = VisitorFramework::Typelist<E1, E2>;
+    class E1; class E2; class NonVisitable;
+    using typelist = VisitorFramework::Typelist<E1, E2, NonVisitable>;
 
 ## and define a Repository:
 
