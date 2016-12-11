@@ -12,9 +12,8 @@ see DemoSwitchCyclicAcyclic.cpp
         auto pNVWA = std::make_shared<NonVisitableWithAccessor>();
 
         visitables.push_back(SharedPointer(new E1));
-        visitables.push_back(SharedPointer(new E2));
+        ...
         visitables.push_back(SharedPointer(new E3));
-        visitables.push_back(SharedPointer(new AdapterReference<NonVisitable>(nv)));
-        visitables.push_back(SharedPointer(new AdapterWeak<NonVisitableWithAccessor>(pNVWA)));
 
         demoRunVisitor(visitor, visitables);
+    }
