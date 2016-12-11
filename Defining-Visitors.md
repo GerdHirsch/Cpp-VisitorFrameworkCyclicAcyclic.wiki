@@ -1,8 +1,7 @@
 [next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Run-Visitors)
 
 To define a Visitor you 
-can either use `visits<typelist>` or specify a list of types `visits<E1, E2, NonVisitable>`
-to inherit from
+can either use `visits<typelist>` to inherit from or specify a list of types `visits<E1, E2, NonVisitable>`
 with the types you want to visit:
 
     #include "MyRepository.h"
