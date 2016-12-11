@@ -1,6 +1,7 @@
 [next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitors)
 
-see also SwitchCyclicAcyclicVisitables.h 
+Create a Header for each Type you want to make visitable, and let it inherit from
+`Repository::Visitable<..>`.
 
     #include "MyRepository.h"
     class E1 : public Repository::VisitableImpl<E1>
@@ -16,4 +17,7 @@ see also SwitchCyclicAcyclicVisitables.h
         std::string toString() const { return "NonVisitable"; }
     };
   
+
+see also SwitchCyclicAcyclicVisitables.h 
+
 [next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitors)  
