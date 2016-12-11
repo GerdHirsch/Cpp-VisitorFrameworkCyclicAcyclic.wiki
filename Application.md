@@ -7,8 +7,6 @@ see DemoSwitchCyclicAcyclic.cpp
         Visitables visitables;
 
         DemoVisitor visitor;
-        NonVisitable nv;
-        auto pNVWA = std::make_shared<NonVisitableWithAccessor>();
 
         visitables.push_back(SharedPointer(new E1));
         ...
