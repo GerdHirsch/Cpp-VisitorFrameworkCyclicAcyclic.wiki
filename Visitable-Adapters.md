@@ -18,6 +18,7 @@ There are two kinds of Adapters predefined in the `Repository` for convenience, 
     template<class Adaptee>
     using AdapterReference = Repository::AdapterByReference<Adaptee>;
     ...
+    Visitables visitables;
     DemoVisitor visitor;
     
     NonVisitable nv;
