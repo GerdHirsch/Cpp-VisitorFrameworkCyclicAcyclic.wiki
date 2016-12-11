@@ -11,7 +11,7 @@ Create a Header MyRepository.h with the following definitions:
     using typelist = VisitorFramework::Typelist<E1, E2, NonVisitable>;
 
 You only need forward declarations of the types. If a type is not 
-Visitable, 
+[Visitable](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitables),
 use an 
 [Adapter](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitable-Adapters)
 
