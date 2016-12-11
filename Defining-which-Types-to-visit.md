@@ -25,7 +25,7 @@ use an
     <
       VisitorFramework::EmptyLoggingPolicy, // logs nothing
       BaseKind::Abstract, // no default methods
-      typelist // the types you want to visit
+      typelist            // the types you want to visit
     >;
 switch betwenn cyclic and acyclic by exchanging `namespace CAR = `.
 
