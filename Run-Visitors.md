@@ -14,3 +14,4 @@ Defined in DemoRunVisitor.cpp
 
         std::cout << std::endl << "==== " << visitor.toString() << " ====" << std::endl;
     }
+see also: [Application](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Application)
