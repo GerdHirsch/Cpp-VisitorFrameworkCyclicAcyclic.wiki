@@ -4,6 +4,7 @@ see also SwitchCyclicAcyclicVisitables.h
     class E1 : public Repository::VisitableImpl<E1>
     {
     public:
+        void operation() {...}
 	std::string toString() const { return "E1"; }
     };
     
