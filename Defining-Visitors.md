@@ -16,5 +16,5 @@ you want to visit to inherit from:
     //	std::cout << toString() << "::visit(" << v.toString() << ")" << std::endl;
     //}
     };
-If you specify `BaseKind::Default` in the Repository, you only have to provide a `visit(..)` method for
-Types you realy want to visit.
+If you specify `BaseKind::Default` in the Repository, you don´t have to provide a `visit(..)` method for
+all Types in the `typelist`, but only for Types you realy want to visit.
