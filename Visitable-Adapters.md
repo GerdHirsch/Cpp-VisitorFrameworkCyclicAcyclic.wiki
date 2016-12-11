@@ -1,4 +1,4 @@
-Types that don´t inherit from your Repository, like NonVisitable below can be adapted by an Adapter.
+Types that don´t inherit from your Repository, like `NonVisitable` below can be adapted by an Adapter.
 
     #include "NonVisitable.h"
 
