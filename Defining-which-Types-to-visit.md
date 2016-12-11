@@ -24,8 +24,8 @@ use an
     using Repository = CAR::Repository
     <
       VisitorFramework::EmptyLoggingPolicy, // logs nothing
-      BaseKind::Abstract, // no default methods
-      typelist            // the types you want to visit
+      BaseKind::Abstract,                   // no default methods
+      typelist                              // the types you want to visit
     >;
 switch betwenn cyclic and acyclic by exchanging `namespace CAR = `.
 
