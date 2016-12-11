@@ -17,4 +17,4 @@ you want to visit to inherit from:
     //}
     };
 If you specify `BaseKind::Default` in the Repository, you don´t have to provide a `visit(..)` method for
-all Types in the `typelist`, but only for Types you realy want to visit.
+all Types in the `typelist`, but only for Types you realy want to visit. The Framework provides a default `visit(..)` method that uses the specified DefaultPolicy.
