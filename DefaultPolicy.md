@@ -11,5 +11,5 @@ There are some `DefaultPolicies` defined in DefaultPolicy.h
         template<class Visitable, class Visitor>
         static void logAccepted(Visitable const& visitable, Visitor const& visitor){}
     };
-    struct StdOutLoggingPolicy{};
+    struct StdOutLoggingPolicy{ /* method signatures as above */ };
     }
