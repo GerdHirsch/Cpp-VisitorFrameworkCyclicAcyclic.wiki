@@ -22,7 +22,12 @@ Create a Header MyRepository.h with the following definitions:
       BaseKind::Abstract, // no default methods
       typelist // the types you want to visit
     >;
-switch betwenn cyclic and acyclic by exchanging `namespace CAR = `
+switch betwenn cyclic and acyclic by exchanging `namespace CAR = `.
+
+With `BaseKind::Default`, a default method is generated which uses
+the specified DefaultPolicy.
+
+You can also specifiy the list of types as an argument instead of `typelist`.
 
 see also DemoApplication VisitorApplication/src/SwitchCyclicAcyclicRepository.h
 
