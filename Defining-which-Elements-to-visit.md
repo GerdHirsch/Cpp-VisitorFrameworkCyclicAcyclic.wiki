@@ -1,4 +1,5 @@
 Create a Header MyRepository.h with the following definitions.
+[next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitables)
 
 ## just define a List of Types you want to visit:
     
