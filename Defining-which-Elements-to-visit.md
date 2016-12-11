@@ -1,5 +1,8 @@
 see also DemoApplication VisitorApplication/src/SwitchCyclicAcyclicRepository.h
 
+switch betwenn cyclic and acyclic in Header SwitchCyclicAcyclicRepository.h by exchanging 
+VF::Cyclic::Repository with VF::Acyclic::Repository
+
 Create a Header MyRepository.h with the following definitions.
 
 ## just define a List of Types you want to visit:
