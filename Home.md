@@ -10,7 +10,7 @@ between Cyclic/Acyclic Visitors
 
 between default and abstract implementation of Visitor::visit  
 
-between different LoggingPolicies for Visior::visit(..) and Visitables::accept(..)
+between different LoggingPolicies for Visitor::visit(..) and Visitables::accept(..)
 
 and Adapters for NonVisitables with different StoragePolicies (ByReference, ByWeakPointer, BySharedPointer as Defaults)
 
