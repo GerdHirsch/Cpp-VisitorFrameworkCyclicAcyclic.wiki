@@ -28,7 +28,8 @@ If you specify [`BaseKind::Default`](https://github.com/GerdHirsch/Cpp-VisitorFr
 in the 
 [`Repository`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-which-Types-to-visit),
 you don't have to provide a `visit(..)` method for
-all Types in the `typelist`, but only for Types you realy want to visit. The Framework provides a default `visit(..)` method that uses the specified DefaultPolicy.
+all Types in the `typelist`, but only for Types you realy want to visit. The Framework provides a default `visit(..)` method that uses the specified 
+[`DefaultPolicy`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/DefaultPolicy).
 
 see also: SwitchCyclicAcyclicVisitors.h
 
