@@ -12,7 +12,7 @@ Create a Header MyRepository.h with the following definitions:
 
 ## and define a Repository:
 
-    //shortcut for a long namespace
+    //shortcut for CyclicAcyclicRepository
     //namespace CAR = VisitorFramework::Cyclic;
     namespace CAR = VisitorFramework::Acyclic;
 
