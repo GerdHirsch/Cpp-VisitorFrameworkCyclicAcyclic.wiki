@@ -11,7 +11,7 @@ see also SwitchCyclicAcyclicVisitables.h
     };
 
     class NonVisitable{
-	std::string toString() const { return "NonVisitable"; }
+        std::string toString() const { return "NonVisitable"; }
     };
   
 [next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitors)  
