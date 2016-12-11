@@ -1,4 +1,4 @@
-[next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Using-Visitors)
+[next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Run-Visitors)
 
 Either you can use `visits<typelist>`or specify a list of types `visits<E1, E2, NonVisitable>`
 you want to visit to inherit from:
@@ -21,4 +21,4 @@ you want to visit to inherit from:
 If you specify `BaseKind::Default` in the Repository, you don´t have to provide a `visit(..)` method for
 all Types in the `typelist`, but only for Types you realy want to visit. The Framework provides a default `visit(..)` method that uses the specified DefaultPolicy.
 
-[next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Using-Visitors)
+[next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Run-Visitors)
