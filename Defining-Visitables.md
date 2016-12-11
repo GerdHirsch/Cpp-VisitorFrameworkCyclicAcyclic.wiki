@@ -11,6 +11,7 @@ see also SwitchCyclicAcyclicVisitables.h
     };
 
     class NonVisitable{
+    public:
         std::string toString() const { return "NonVisitable"; }
     };
   
