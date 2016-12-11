@@ -1,7 +1,8 @@
 [next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitable-Adapters)
 
-see also DemoSwitchCyclicAcyclic.cpp
-
+The Application defines some aliasee für `SharedPointer` and `Visitables`, 
+defines some objects and runs the visitor against the visitables in the container.
+ 
     using SharedPointer = std::shared_ptr<Repository::Visitable>;
     using Visitables = std::vector<SharedPointer>;
 
@@ -16,6 +17,8 @@ see also DemoSwitchCyclicAcyclic.cpp
 
         demoRunVisitor(visitor, visitables);
     }
+see also DemoSwitchCyclicAcyclic.cpp
+
 see also [demoRunVisitor](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Run-Visitors)
 
 [next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitable-Adapters)
