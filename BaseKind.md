@@ -5,8 +5,6 @@ They are used to select special implementations of visitor base classes in your 
 and can be seen
 as abstract properties you want your visitors to have.
 
-see also: [Repository](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-which-Types-to-visit)
-
     namespace BaseKind{
     class Default;
     class Abstract;
