@@ -9,5 +9,9 @@ see also SwitchCyclicAcyclicVisitables.h
         void operation() {...}
 	std::string toString() const { return "E1"; }
     };
+
+    class NonVisitable{
+	std::string toString() const { return "NonVisitable"; }
+    };
   
 [next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitors)  
