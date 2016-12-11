@@ -5,8 +5,10 @@ There are two kinds of Adapters predefined in the `Repository` for convenience, 
     #include "NonVisitable.h"
 
     using SharedPointer = std::shared_ptr<Visitable>;
+    using Visitables = std::vector<SharedPointer>;
 
-    template<class Adaptee> // example for userdefined StoragePolicy
+    // example for userdefined StoragePolicy
+    template<class Adaptee> 
     using MyAdapter = 
         Repository::VisitableAdapter<Adaptee, VisitorFramework::StorageByWeakpointer<Adaptee>>;
 
