@@ -3,6 +3,7 @@ No matter whether you want to switch between Cyclic and Acyclic or not, you have
 
 ## Defining which Elements to visit
 see also DemoApplication VisitorApplication/src/SwitchCyclicAcyclicRepository.h
+
 Create a Header MyRepository.h with the following definitions.
 
 ### just define a List of Types you want to visit:
@@ -25,13 +26,3 @@ Create a Header MyRepository.h with the following definitions.
       typelist // the types you want to visit
     >;
 
-## Defining Visitables
-see also SwitchCyclicAcyclicVisitables.h
-
-    #include "MyRepository.h"
-    class E1 : public Repository::VisitableImpl<E1>
-    {
-    public:
-	std::string toString() const { return "E1"; }
-    };
-    
