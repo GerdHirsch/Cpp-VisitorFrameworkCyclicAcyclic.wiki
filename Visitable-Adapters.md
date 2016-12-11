@@ -7,7 +7,8 @@ There are two kinds of Adapters predefined in the `Repository` for convenience, 
     using SharedPointer = std::shared_ptr<Visitable>;
 
     template<class Adaptee>
-    using MyAdapter = Repository::VisitableAdapter<Adaptee, VisitorFramework::StorageByWeakPointer<Adaptee>>;
+    using MyAdapter = 
+        Repository::VisitableAdapter<Adaptee, VisitorFramework::StorageByWeakPointer<Adaptee>>;
 
     template<class Adaptee>
     using AdapterWeak = Repository::AdapterByWeakpointer<Adaptee>;
