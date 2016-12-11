@@ -1,4 +1,6 @@
 Types that don´t inherit from your Repository, like `NonVisitable` below can be adapted by an Adapter.
+There are two kinds of Adapters predefined in the `Repository` for convenience, but you can also specify your own
+`StoragePolicy`.
 
     #include "NonVisitable.h"
 
