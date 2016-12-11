@@ -1,6 +1,8 @@
 There are two classes declared in namespace `BaseKind` : 
 `Default` and `Abstract`.
-They are used to select special implementations of visitor base classes and can be seen
+They are used to select special implementations of visitor base classes in your [`Repository`]
+(https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-which-Types-to-visit)
+and can be seen
 as abstract properties you want your visitors to have.
 
 see also: [Repository](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-which-Types-to-visit)
