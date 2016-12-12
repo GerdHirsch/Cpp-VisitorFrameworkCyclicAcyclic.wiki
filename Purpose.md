@@ -1,4 +1,5 @@
-Welcome to the Cpp-VisitorFrameworkCyclicAcyclic wiki!
+The purpose of the framework is to define the single point of decision
+for all general properties of a visitor implementation.
 
 You will find an Example in DemoApplication and a brief introduction in [CyclicAcyclicExample](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/CyclicAcyclicExample).
 
