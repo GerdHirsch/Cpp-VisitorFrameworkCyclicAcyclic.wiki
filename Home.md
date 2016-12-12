@@ -1,3 +1,4 @@
+#Purpose
 The purpose of the framework is to define the single point of decision
 for all general properties of a visitor implementation.
 
