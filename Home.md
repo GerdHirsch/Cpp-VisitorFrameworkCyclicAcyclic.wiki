@@ -4,9 +4,8 @@ for all general properties of a visitor implementation.
 
 You will find an Example in DemoApplication and a brief introduction in [CyclicAcyclicExample](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/CyclicAcyclicExample).
 
-#Cpp-VisitorTemplateCyclicAcyclic
-
-A Framework for the Visitor Pattern to switch 
+##General Properties to be defined 
+This is a Framework for the Visitor Pattern to switch 
 
 between Cyclic/Acyclic Visitors
 
