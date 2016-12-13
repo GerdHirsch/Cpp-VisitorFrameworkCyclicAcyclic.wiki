@@ -2,7 +2,9 @@
 
 The Application defines the aliases `SharedPointer` and 
 `Visitables`, 
-defines some objects and runs the `visitor` against the 
+defines some objects and runs the 
+[`visitor`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitors) 
+against the 
 [`visitables`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitables)
 in the container `visitables`.
  
