@@ -1,9 +1,15 @@
 #Acyclic
-    
+Acyclic Visitor base is the pure abstract empty class Visitor
+for all Visitable, no matter to which familiy of Visitables
+they belong to.
+
     struct Visitor{
         virtual ~Visitor(){}
         virtual std::string toString() const = 0;
     };
+class Visitor is just needed to declare the signature
+of `accept(Visitor&)`.
+
     class Visitable
     {
     public:
