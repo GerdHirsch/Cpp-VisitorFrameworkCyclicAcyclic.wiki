@@ -33,7 +33,7 @@ switch betwenn cyclic and acyclic by exchanging `namespace CAR = `.
 
 switch betwenn different types of DefaultPolicies by choosing the one you want
 
-switch betwenn [`BaseKind`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/BaseKind)`::Abstract`
+switch betwenn `[BaseKind](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/BaseKind::Abstract`
 and `BaseKind::Default`
 
 You can also specifiy a comma separated list of types as an argument instead of `typelist`.
