@@ -1,0 +1,1 @@
+To give special access to the visitors, a Visitable can define an inner `class Accessor{...};`
