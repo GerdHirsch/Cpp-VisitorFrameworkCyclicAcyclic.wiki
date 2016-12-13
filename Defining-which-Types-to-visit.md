@@ -14,7 +14,7 @@ Create a Header MyRepository.h with the following definitions:
 You only need forward declarations of the types. If a type is not 
 [Visitable](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitables),
 use an 
-[Adapter](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitable-Adapters)
+[Adapter](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitable-Adapters).
 
 ## and define a Repository:
 
