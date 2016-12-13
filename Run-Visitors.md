@@ -1,4 +1,4 @@
-Defined in DemoRunVisitor.cpp
+Defined in DemoRunVisitor.h
 
     template<class Visitor, class Visitables>
     inline
