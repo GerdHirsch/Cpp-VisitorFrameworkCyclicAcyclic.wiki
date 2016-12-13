@@ -1,6 +1,6 @@
 [next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitables)
 
-#Defining the Single Point of Decision
+#Single Point of Decision
 Create a Header MyRepository.h with the following definitions:
 
 ## just define a List of Types you want to visit:
