@@ -17,4 +17,4 @@ To give special access to the visitors, a Visitable can define an inner `class A
     private:
         std::string data;
     };
-Acyclic Visitors inherit protected from these `Accessor`s and therefore are able to use the static interface, no matter whether the type inherits from `Repository::VisitableImpl<..>` or not.
+Acyclic Visitors inherit protected from these `Accessor`s and therefore are able to use the static interface inside of the `visit(..)` methods, no matter whether the type inherits from `Repository::VisitableImpl<..>` or not.
