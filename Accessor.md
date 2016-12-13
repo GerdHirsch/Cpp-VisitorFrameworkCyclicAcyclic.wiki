@@ -1,1 +1,19 @@
 To give special access to the visitors, a Visitable can define an inner `class Accessor{...};`
+
+    class NonVisitableWithAccessor{
+    public:
+
+        std::string toString() const {...}
+
+        class Accessor{
+        protected:
+            static void setData(this_type& This, std::string data){
+                 This.data = data;
+            }
+            static std::string getData(this_type& This){
+                 return This.data;
+            }
+         };
+    private:
+        std::string data;
+    };
