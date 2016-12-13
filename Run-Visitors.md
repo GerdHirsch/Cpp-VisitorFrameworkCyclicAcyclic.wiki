@@ -4,14 +4,10 @@ Defined in DemoRunVisitor.h
     inline
     void demoRunVisitor(Visitor& visitor, Visitables& visitables){
         std::cout << std::endl << "==== " << visitor.toString() << " ====" << std::endl;
-        std::for_each
-        (    visitables.begin(), visitables.end(),
-            [&visitor](auto& visitable){
-                std::cout << "---" << std::endl;
-                visitable->accept(visitor);
-            }
-        );
-
+        for(auto& visitable : visitables){
+            std::cout << "---" << std::endl;
+            visitable->accept(visitor);
+        }
         std::cout << std::endl << "==== " << visitor.toString() << " ====" << std::endl;
     }
 see also: [Application](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Application)
