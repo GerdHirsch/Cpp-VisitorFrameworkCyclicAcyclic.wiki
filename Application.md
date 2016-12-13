@@ -1,6 +1,6 @@
 [next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitable-Adapters)
 
-The Application defines some aliases for `SharedPointer` and 
+The Application defines the aliases `SharedPointer` and 
 `Visitables`, 
 defines some objects and runs the `visitor` against the 
 [`visitables`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitables)
