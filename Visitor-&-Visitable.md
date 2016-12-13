@@ -1,6 +1,6 @@
 #Acyclic
 Acyclic Visitor base is the pure abstract empty class Visitor
-for all Visitable, no matter to which familiy of Visitables
+for all Visitables, no matter to which familiy of Visitables
 they belong to.
 
     struct Visitor{
