@@ -28,3 +28,5 @@ Non visitable types can be adapted by an adapter. There are many ways to manage 
     };
     }
 If you want to provide your own StoragePolicy, it must define appropriate types and operations for the Adapters, like the ones above.
+
+[Application](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Application)
