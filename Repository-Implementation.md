@@ -39,6 +39,8 @@ A more detailed description can be found in
 
 The `Visitable` delegates to `Cyclic::Visitable<VisitorBase>` see
 [Visitor & Visitable](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitor-&-Visitable).
+It can be used to define Pointers or Smartpointers to Visitables.
+
 The `VisitableImpl<..>`delegates to `Cyclic::VisitableImpl<..>` see
 [VisitableImpl](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/VisitableImpl-Cyclic-Implementation).
 
