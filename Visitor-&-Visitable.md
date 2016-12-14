@@ -9,7 +9,7 @@ that all Visitors want to visit and therefore must be accepted by
    void visit(En& v) = 0; 
 };`
 
-This is a application specific family of types and the resulting Visitor type application specific too. 
+This is an application specific family of types and the resulting Visitor type application specific too. 
 Because the base of all Visitables must define `accept(..)` it's also application specific.
 
 The `template Visitable` decouples each other. The template parameter `VisitorBase` is the pure abstract concept of
