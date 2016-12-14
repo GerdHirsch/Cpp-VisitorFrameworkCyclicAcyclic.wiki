@@ -3,7 +3,7 @@ The Repository is the "Facade" to the different templates in the namespaces Cycl
 It is the single point of decision **(SPoD)** to choose the properties you want for your implementation.
 The technique  used is a **template as a Repository of properties** which provide an unique and easy to use API to the different templates in the namespaces `Cyclic` and `Acyclic`.
 
-The `Repository` generates basetypes for `
+The `Repository` generates basetypes for
 [`Visitors`] (https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitors)
 and 
 [`Visitables`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitables)
