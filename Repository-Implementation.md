@@ -1,5 +1,6 @@
-The `Repository` is a template, that generates basetypes for `Visitors` and `Visitables` to inherit from. 
-For this purpose it needs to know the properties the types should have, storing it and provide it to its 
+The `Repository` is a template, that generates basetypes for `Visitors` and `Visitables` to inherit from,
+and Adapters for NonVisitable types.
+For this purpose it needs to know types to visit and their properties, storing it and forward the properties to its 
 inner templates.
 
     template<class LoggingPolicy, class BaseKind_, class ...Visitables>
