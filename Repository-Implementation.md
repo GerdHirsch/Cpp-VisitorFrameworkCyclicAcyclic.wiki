@@ -18,7 +18,7 @@ For this purpose it needs to know the types to be visited and their properties, 
         using Visitable = 
 
         template<class ConcreteVisitable>
-        using VisitableImpl =
+        using VisitableImpl = Cyclic::VisitableImpl<ConcreteVisitable, VisitorBase, LoggingPolicy>;
     //=================================================================
     // VisitableAdapters
     //=================================================================
