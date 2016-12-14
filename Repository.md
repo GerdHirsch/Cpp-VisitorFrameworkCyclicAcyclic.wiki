@@ -13,7 +13,7 @@ and ready to use
 for NonVisitable types.
 For this purpose it needs to know the types to be visited and their properties, storing it and forward the properties to its inner templates.
 
-Here the
-[usage, SPoD](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-which-Types-to-visit)
-is described and here the
-[implementation](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Repository-Implementation).
+An example of the usage and **SPoD** ist 
+[here](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-which-Types-to-visit)
+and a description of the implementation is
+[here](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Repository-Implementation).
