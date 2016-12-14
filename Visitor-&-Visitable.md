@@ -8,6 +8,7 @@ that all Visitors want to visit and therefore must be accepted by
    void visit(E1& v) = 0; 
    void visit(En& v) = 0; 
 };`
+
 This family of types are application specific and the resulting Visitor type too. 
 Because the base of all Visitables must define `accept(..)` it's also application specific.
 
