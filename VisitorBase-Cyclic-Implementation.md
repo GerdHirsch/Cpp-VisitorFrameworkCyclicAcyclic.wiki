@@ -1,3 +1,4 @@
+The Repository 
     template<class LoggingPolicy, class BaseKind_, class ...Visitables>
     struct Repository{
 
@@ -6,8 +7,9 @@
         implementsVisitor<Visitables...>;
     ...
     };
+The switch been abstract and default implementation
 
-    
+    namespace Cyclic{
     template<class LoggingPolicy_, class = BaseKind::Abstract>
     struct VisitorBase{
         template<class ...Visitables>
@@ -18,3 +20,4 @@
         template<class ...Visitables>
         using implementsVisitor = Cyclic::InheritFromDefault<LoggingPolicy_, Visitables...>;
     };
+    }
