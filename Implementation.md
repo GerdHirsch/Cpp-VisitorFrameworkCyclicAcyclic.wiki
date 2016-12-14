@@ -7,4 +7,6 @@
 
 [VisitableImpl Cyclic Implementation](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/VisitableImpl-Cyclic-Implementation)
 
+[Adapter Cyclic Implementation](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Adapter-Cyclic-Implementation)
+
 [Typelist](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Typelist)
