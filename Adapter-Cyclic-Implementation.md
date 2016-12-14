@@ -19,8 +19,9 @@ the repository is created: `using AdapterWeakpointer = `.
 
     ...
 
-`VisitorBase` is used as
+`LoggingPolicy` and `VisitorBase` is used as arguments from `Repository`. The convenience interfaces define in addition, a `StoragePolicy`.
 
+    namespace Cyclic{
     template
 	<
 		class Adaptee,
@@ -51,3 +52,4 @@ the repository is created: `using AdapterWeakpointer = `.
 		return message;
 	}
     };
+    }
