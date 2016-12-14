@@ -11,7 +11,7 @@ just disposes the list and delegates to Visitor.
         implementsVisitor<Visitables...>;
     ...
     };
-`Cyclic::VisitorBase` is the switch between abstract and default implementations
+`Cyclic::SwitchBaseKind` is the switch between abstract and default implementations
 for `visit(..)` which are generated via the inner `template implementsVisitor<Visitables...>`.
 
     namespace Cyclic{
