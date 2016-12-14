@@ -16,7 +16,7 @@ You only need forward declarations of the types. If a type is not
 use an 
 [Adapter](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitable-Adapters).
 
-## and define a Repository:
+## and define (instantiate) a Repository:
 
     //CAR = shortcut for CyclicAcyclicRepository
     //namespace CAR = VisitorFramework::Cyclic;
