@@ -1,7 +1,7 @@
 ##some documentation about implementations
 [Visitable & Visitor Cyclic & Acyclic](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitor-&-Visitable)
 
-[Repository Implementation](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Repository-Implementation)
+[Repository Cyclic Implementation](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Repository-Implementation)
 
 [VisitorBase Cyclic Implementation](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/VisitorBase-Cyclic-Implementation)
 
