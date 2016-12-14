@@ -23,7 +23,7 @@ for `visit(..)` which are generated via the inner `template implementsVisitor<Vi
         template<class ...Visitables>
         using implementsVisitor = Cyclic::InheritFromDefault<LoggingPolicy_, Visitables...>;
     };
-    `InheritFromDefault` is similar implemented like `InheritFromAbstract`
+`InheritFromDefault` is similar implemented like `InheritFromAbstract`
 
     template<class ToVisit, class... Rest>
     struct InheritFromAbstract
