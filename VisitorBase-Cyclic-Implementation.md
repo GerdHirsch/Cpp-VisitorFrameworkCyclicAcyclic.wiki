@@ -45,4 +45,4 @@ Argument and the primary inherits from itself by reducing the list of Visitables
         virtual std::string toString() const = 0;
     };
 
-}
+    }
