@@ -28,7 +28,7 @@ Switch between different implementations by choosing `Cyclic::Repository` or `Ac
     //=================================================================
     // Visitables
     //=================================================================
-        using Visitable = 
+        using Visitable = Cyclic::Visitable<VisitorBase>;
 
         template<class ConcreteVisitable>
         using VisitableImpl = 
@@ -37,14 +37,15 @@ Switch between different implementations by choosing `Cyclic::Repository` or `Ac
     // VisitableAdapters
     //=================================================================
         template<class Adaptee, class StoragePolicy>
-        using VisitableAdapter =
+        using VisitableAdapter = 
+            Cyclic::VisitableAdapter<Adaptee, StoragePolicy, LoggingPolicy, VisitorBase>;
 
         // Convenience Interfaces
         template<class Adaptee>
-        using AdapterByWeakpointer =
+        using AdapterByWeakpointer = VisitableAdapter<Adaptee, StorageByWeakpointer<Adaptee>>;
 
         template<class Adaptee>
-        using AdapterByReference =
+        using AdapterByReference = VisitableAdapter<Adaptee, StorageByReference<Adaptee>>;
     };
     } // end namespace
 
