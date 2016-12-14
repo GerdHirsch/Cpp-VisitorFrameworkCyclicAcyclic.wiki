@@ -13,7 +13,7 @@ the repository is created: `using VisitableAdapter = `.
         // Convenience Interfaces
         template<class Adaptee>
         using AdapterByWeakpointer =
-	    VisitableAdapter<Adaptee, StorageByWeakpointer<Adaptee>>;
+	        VisitableAdapter<Adaptee, StorageByWeakpointer<Adaptee>>;
         template<class Adaptee>
         using AdapterByReference =
 		    VisitableAdapter<Adaptee, StorageByReference<Adaptee>>;
