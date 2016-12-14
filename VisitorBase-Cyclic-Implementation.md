@@ -1,10 +1,6 @@
 The Repository generates the application specific visitor base 
 with the parameters, the repository is created: `using Visitor = `.
 
-`Cyclic::VisitorBase` is the switch between abstract and default implementations
-for `visit(..)` which are generated via the inner `template implementsVisitor<Visitables...>`.
-
-
     template<class LoggingPolicy, class BaseKind_, class ...Visitables>
     struct Repository{
 
@@ -13,7 +9,8 @@ for `visit(..)` which are generated via the inner `template implementsVisitor<Vi
         implementsVisitor<Visitables...>;
     ...
     };
-The switch been abstract and default implementation
+`Cyclic::VisitorBase` is the switch between abstract and default implementations
+for `visit(..)` which are generated via the inner `template implementsVisitor<Visitables...>`.
 
     namespace Cyclic{
     template<class LoggingPolicy_, class = BaseKind::Abstract>
