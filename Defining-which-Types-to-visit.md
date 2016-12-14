@@ -32,7 +32,7 @@ use an
 switch betwenn cyclic and acyclic by exchanging `namespace CAR = `.
 
 switch betwenn different types of 
-[DefaultPolicies](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/StoragePolicy)
+[DefaultPolicies](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/DefaultPolicy)
 by choosing the one you want
 
 switch betwenn different [`BaseKind`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/BaseKind) by choosing `BaseKind::Abstract` or `BaseKind::Default`
