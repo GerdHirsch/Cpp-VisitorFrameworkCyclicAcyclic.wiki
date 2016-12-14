@@ -6,17 +6,17 @@ the repository is created: `using VisitableAdapter = `.
     struct Repository{
     using VisitorBase = ...
     ...
-	template<class Adaptee, class StoragePolicy>
-	using VisitableAdapter =
-			Cyclic::VisitableAdapter<Adaptee, StoragePolicy, LoggingPolicy, VisitorBase>;
+        template<class Adaptee, class StoragePolicy>
+        using VisitableAdapter =
+		    Cyclic::VisitableAdapter<Adaptee, StoragePolicy, LoggingPolicy, VisitorBase>;
 
-	// Convenience Interfaces
-	template<class Adaptee>
-	using AdapterByWeakpointer =
-			VisitableAdapter<Adaptee, StorageByWeakpointer<Adaptee>>;
-	template<class Adaptee>
-	using AdapterByReference =
-			VisitableAdapter<Adaptee, StorageByReference<Adaptee>>;
+        // Convenience Interfaces
+        template<class Adaptee>
+        using AdapterByWeakpointer =
+	    VisitableAdapter<Adaptee, StorageByWeakpointer<Adaptee>>;
+        template<class Adaptee>
+        using AdapterByReference =
+		    VisitableAdapter<Adaptee, StorageByReference<Adaptee>>;
 
     ...
 
