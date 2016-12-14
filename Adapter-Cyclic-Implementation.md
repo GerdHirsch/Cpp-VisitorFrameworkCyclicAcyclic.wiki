@@ -52,5 +52,6 @@ the repository is created: `using VisitableAdapter = `.
 		    message += this->getVisitable()->toString();
 		    return message;
 	    }
-        };
+    };
     } //namespace
+The `VisitableAdapter` inherits from `VisitableImpl<..>` and from the `StoragePolicy`. It uses the StoragePolicy to store the `Adaptee`. It provides a `getVisitable()` method, which is used from `VisitableImpl<..>::accept(..)`
