@@ -41,7 +41,8 @@ The `Visitable` delegates to `Cyclic::Visitable<VisitorBase>` see
 [Visitor & Visitable](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitor-&-Visitable).
 It can be used to define Pointers or Smartpointers to Visitables: `std::shared_ptr<Repository::Visitable>`.
 
-The `VisitableImpl<..>`delegates to `Cyclic::VisitableImpl<..>` see
+The `VisitableImpl<..>`delegates to `Cyclic::VisitableImpl<..>`.
+A more detailed discussion can be found in
 [VisitableImpl](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/VisitableImpl-Cyclic-Implementation).
 It provides the infrastructure for the visitor pattern i.e. the implementation for the method `accept(VisitorBase&)`.
 
@@ -56,7 +57,9 @@ It provides the infrastructure for the visitor pattern i.e. the implementation f
 The `VisitableAdapter` creates an Adapter for NonVisitable types. It's parameterized by the type to be adapted and
 a 
 [`StoragePolicy`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/StoragePolicy)
-to be used to store the `Adaptee`.
+to be used to store the `Adaptee`. For convenience, adapters with predefined storage policies are defined.
+A more detailed discussion can be found in
+[Adpater Implementation](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Adapter-Cyclic-Implementation).
 
     //=================================================================
     // VisitableAdapters
