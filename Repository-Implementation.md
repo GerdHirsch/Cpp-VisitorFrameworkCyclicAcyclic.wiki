@@ -12,7 +12,7 @@ Switch between different implementations by choosing `Cyclic::Repository` or `Ac
     // Visitors
     //=================================================================
         using Visitor = 
-            typename Cyclic::VisitorBase<LoggingPolicy, BaseKind_>
+            typename Cyclic::SwitchBaseKind<LoggingPolicy, BaseKind_>
                 ::template implementsVisitor<Visitables...>;
         using VisitorBase = Visitor;
         /**
