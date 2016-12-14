@@ -27,7 +27,7 @@ a Visitor with it's help, the application specific type is injected into the fra
 
 #Acyclic
 Acyclic Visitor base is the pure abstract empty class Visitor
-for all Visitables, no matter to which familiy of Visitables
+be accepted by all Visitables, no matter to which familiy of Visitables
 they belong to.
 
     struct Visitor{
