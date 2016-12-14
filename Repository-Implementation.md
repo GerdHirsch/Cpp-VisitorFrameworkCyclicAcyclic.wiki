@@ -2,6 +2,8 @@ The `Repository` is a template, that generates basetypes for `Visitors` and `Vis
 and Adapters for NonVisitable types.
 For this purpose it needs to know the types to be visited and their properties, storing it and forward the properties to its inner templates.
 
+It is the "Facade" to the different templates in the namespaces Cyclic and Acyclic.
+
     template<class LoggingPolicy, class BaseKind_, class ...Visitables>
     struct Repository{
     //=================================================================
