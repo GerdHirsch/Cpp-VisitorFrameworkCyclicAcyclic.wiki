@@ -1,5 +1,5 @@
 The Repository generates the application specific Adapters with the parameters, 
-the repository is created: `using AdapterWeakpointer = `.
+the repository is created: `using VisitableAdapter = `.
 
     
     template<class LoggingPolicy, class BaseKind_, class ...Visitables>
