@@ -1,6 +1,9 @@
 #Cyclic
 Cyclic Visitor base declare an operation `virtual void visit(ElementType&)` for each type of element
-that all Visitors want to visit and therefore must be accepted by `void Visitable::accept(CyclicVisitor&)`.
+that all Visitors want to visit and therefore must be accepted by 
+
+`void Visitable::accept(MyCyclicVisitor&)`.
+
 This family of types are application specific and the resulting Visitor type too. 
 Because the base of all Visitables must define `accept(..)` it's also application specific.
 
