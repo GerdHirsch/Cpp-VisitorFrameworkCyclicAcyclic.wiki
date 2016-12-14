@@ -21,7 +21,7 @@ is the baseclass of all visitables of a familiy accepting `VisitorBase`.
 
 The implementation `Cyclic::VisitableImpl<..>` is based on the **template method pattern** of the "Gang of Four".
 The "template method" is the method `accept(VisitorBase& )`. 
-A "hook method" is the method `getVisitable()` which must be redifined by the specialization, if the types of `VisitableImplementation` (i.e. `Adapter`) differ from class `ConcreteVisitable`.
+A "hook method" is the method `getVisitable()` which must be redefined by the specialization, if the types of `VisitableImplementation` (i.e. `Adapter`) differ from class `ConcreteVisitable`.
 
     template
 	<
