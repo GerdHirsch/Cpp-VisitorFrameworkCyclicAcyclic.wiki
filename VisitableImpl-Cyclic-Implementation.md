@@ -15,7 +15,8 @@ with the parameters, the repository is created: `using Visitor = `.
 			Cyclic::VisitableImpl<ConcreteVisitable, VisitorBase, LoggingPolicy>;
     ...
     };
-`Cyclic::Visitable<VisitorBase>` is the baseclass of all visitables of a familiy.
+[`Cyclic::Visitable<VisitorBase>`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitor-&-Visitable)
+is the baseclass of all visitables of a familiy.
 
     template
 	<
