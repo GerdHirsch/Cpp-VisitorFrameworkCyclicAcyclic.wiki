@@ -18,6 +18,9 @@ of `accept(Visitor&)`.
         virtual std::string toString() const = 0;
     };
 #Cyclic
+Cyclic Visitor base declare an operation `virtual void visit(ElementType&)` for each type of element
+that all Visitors want to visit and therefore must be accepted by `void Visitable::accept(CyclicVisitor&)`.
+Visitables  are generated
 
     template<class VisitorBase>
     class Visitable
