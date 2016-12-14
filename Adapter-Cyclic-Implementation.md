@@ -4,6 +4,7 @@ the repository is created: `using VisitableAdapter = `.
     
     template<class LoggingPolicy, class BaseKind_, class ...Visitables>
     struct Repository{
+    using VisitorBase = ...
     ...
 	template<class Adaptee, class StoragePolicy>
 	using VisitableAdapter =
