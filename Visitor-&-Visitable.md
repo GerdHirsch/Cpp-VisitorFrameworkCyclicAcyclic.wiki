@@ -1,5 +1,5 @@
 #Cyclic
-Cyclic Visitor base declare an operation `virtual void visit(ElementType&)` for each type of element
+Cyclic Visitor base declares an operation `virtual void visit(ElementType&)` for each type of element
 that all Visitors want to visit and therefore must be accepted by 
 
 `void Visitable::accept(MyCyclicVisitor&)`.
