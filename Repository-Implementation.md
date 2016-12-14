@@ -1,4 +1,6 @@
-The `Repository` is a template, that generates basetypes for `Visitors` and `Visitables` to inherit from,
+The Repository is the single point of decision **(SPoD)** to choose the properties you want for your implementation.
+The technique  used is a template as a Repository of properties which provide an unique and easy to use API.
+The `Repository` generates basetypes for `Visitors` and `Visitables` to inherit from,
 and Adapters for NonVisitable types.
 For this purpose it needs to know the types to be visited and their properties, storing it and forward the properties to its inner templates.
 
