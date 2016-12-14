@@ -25,7 +25,7 @@ for `visit(..)` which are generated via the inner `template implementsVisitor<Vi
     };
 `InheritFromDefault` is similar implemented like `InheritFromAbstract`. It is explicit specialized for one
 Argument and the primary inherits from itself by reducing the list of Visitables by one type. The list is represented by 
-`template<class ToVisit, class... Rest>`
+`template<class ToVisit, class... Rest>`. The specialization ends the recursion. This creates a structure of linear inherited baseclasses each declaring the matching signature for `virtual void visit(ToVisit&) = 0;`
 
     template<class ToVisit, class... Rest>
     struct InheritFromAbstract
