@@ -1,3 +1,9 @@
+In the following, there is a brief overview of the `Cyclci::Repository`. The `Acyclic::Repository` is similar regarding the
+types and names defined in these templates. 
+
+`VisitorBase` is the type to inherit from, if you want your `visitor`s to visit all `Visitable`s in the list `class ...Visitables`.
+
+`visits<..>` is the type to inherit from, if you want your `visitor`s to visit only the `Visitable`s in the list `class ...ToVisit`.
 
     namespace Cyclic{
     template<class LoggingPolicy, class BaseKind_, class ...Visitables>
