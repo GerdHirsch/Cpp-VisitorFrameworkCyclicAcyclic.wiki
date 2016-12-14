@@ -8,10 +8,19 @@ For this purpose it needs to know the types to be visited and their properties, 
     // Visitors
     //=================================================================
         using Visitor = 
-        using VisitorBase = 
+            typename Cyclic::VisitorBase<LoggingPolicy, BaseKind_>
+                ::template implementsVisitor<Visitables...>;
+        using VisitorBase = Visitor;
+        /**
+         * Interface compatibility with Acyclic Repository
+         */
+        template<class ...ToVisit>
+        struct visits : VisitorBase{};
 
         template<class ...ToVisit>
-        using visits = 
+        struct visits<VisitorFramework::Typelist<ToVisit...>>
+        // delegates to primary DRY Principle
+        : visits<ToVisit...>{};
     //=================================================================
     // Visitables
     //=================================================================
