@@ -13,6 +13,8 @@ A more detailed discussion can be found in
 
 The syntax   `MyVisitor : Repository::visits<typelist>` for cyclic visitors 
 just disposes the list and delegates to Visitor as it can be seen below.
+A more detailed description can be found in 
+[`Typelist`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Typelist).
 
     namespace Cyclic{
     template<class LoggingPolicy, class BaseKind_, class ...Visitables>
