@@ -7,7 +7,8 @@ that all Visitors want to visit and therefore must be accepted by
 This family of types are application specific and the resulting Visitor type too. 
 Because the base of all Visitables must define `accept(..)` it's also application specific.
 
-The `template Visitable` decouples each other.
+The `template Visitable` decouples each other. The template parameter VisitorBase is the pure abstract concept of
+a Visitor.
 
     template<class VisitorBase>
     class Visitable
