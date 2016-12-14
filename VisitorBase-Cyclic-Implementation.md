@@ -24,7 +24,7 @@ for `visit(..)` which are generated via the inner `template implementsVisitor<Vi
         using implementsVisitor = Cyclic::InheritFromDefault<LoggingPolicy_, Visitables...>;
     };
 `InheritFromDefault` is similar implemented like `InheritFromAbstract`. It is explicit specialized for one
-Argument and the primary inherits from itself by reducing the list of Visitables by one Typ. The list is represented by 
+Argument and the primary inherits from itself by reducing the list of Visitables by one type. The list is represented by 
 `template<class ToVisit, class... Rest>`
 
     template<class ToVisit, class... Rest>
