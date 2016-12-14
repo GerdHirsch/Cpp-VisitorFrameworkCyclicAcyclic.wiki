@@ -19,4 +19,5 @@ With `BaseKind::Abstract`, the visit methods will be pure virtual functions:
 
 `void visit(Elementtype&) = 0;`
 
-and therefore, your Visitor classes will be abstract classes if they don't provide for all element types in the base class list `visits<typelist>` a visit method.
+and therefore, your Visitor classes will be abstract classes if they don't provide a visit method
+for all element types in the base class list `visits<typelist>`.
