@@ -31,12 +31,12 @@ the repository is created: `using VisitableAdapter = `.
 		class VisitorBase
 	>
     struct VisitableAdapter :
-	VisitableImpl<
-		Adaptee,
-		VisitorBase,
-		LoggingPolicy,
-		VisitableAdapter<Adaptee, StoragePolicy, LoggingPolicy, VisitorBase>>,
-	StoragePolicy
+	    VisitableImpl<
+		    Adaptee,
+		    VisitorBase,
+		    LoggingPolicy,
+		    VisitableAdapter<Adaptee, StoragePolicy, LoggingPolicy, VisitorBase>>,
+	    StoragePolicy
     {
 	using StorageType = typename StoragePolicy::StorageType;
 	using ReturnType = typename StoragePolicy::ReturnType;
