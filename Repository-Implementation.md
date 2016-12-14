@@ -53,6 +53,11 @@ It provides the infrastructure for the visitor pattern i.e. the implementation f
         template<class ConcreteVisitable>
         using VisitableImpl = 
             Cyclic::VisitableImpl<ConcreteVisitable, VisitorBase, LoggingPolicy>;
+The `VisitableAdapter` creates an Adapter for NonVisitable types. It's parameterized by the type to be adapted and
+a 
+[`StoragePolicy`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/StoragePolicy)
+to be used to store the `Adaptee`.
+
     //=================================================================
     // VisitableAdapters
     //=================================================================
