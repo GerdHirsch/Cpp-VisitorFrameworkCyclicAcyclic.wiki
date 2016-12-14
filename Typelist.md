@@ -3,7 +3,7 @@ Typelist is a non defined template, just to specialize another template:
     template<class ...Types>
     struct Typelist;
 
-For example, the Repository can be used with a typelist, because of specialization:
+For example, `MyVisitor : visits<typelist>` can be used with a typelist, because of specialization:
     
     template<class ...ToVisit>
     struct visits : VisitorBase{};
@@ -13,4 +13,4 @@ For example, the Repository can be used with a typelist, because of specializati
     // delegates to primary DRY Principle
     : visits<ToVisit...>{};
     
-    
+Both implementations of `visits` delegates their implementations to their base class. The Specialization to the primary and the primary template to `VisitorBase`.   
