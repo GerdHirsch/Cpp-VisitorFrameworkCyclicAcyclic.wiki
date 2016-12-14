@@ -3,7 +3,7 @@ types and names defined in these templates.
 
 `Visitor` is the base class of all Visitors of a 
 [instantiated Repository](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-which-Types-to-visit). 
-It delegates its usage to `Cyclic::SwitchBaseKind<..>::template implementsVisitor<Visitables...>`
+It delegates its usage to `Cyclic::SwitchBaseKind<..>::template implementsVisitor<Visitables...>`.
 A more detailed discussion can be found in 
 [Cyclic VisitorBase](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/VisitorBase-Cyclic-Implementation).
 
