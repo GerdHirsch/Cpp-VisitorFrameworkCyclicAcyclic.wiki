@@ -1,3 +1,16 @@
+#Cyclic
+Cyclic Visitor base declare an operation `virtual void visit(ElementType&)` for each type of element
+that all Visitors want to visit and therefore must be accepted by `void Visitable::accept(CyclicVisitor&)`.
+Visitables  are generated
+
+    template<class VisitorBase>
+    class Visitable
+    {
+     public:
+        virtual ~Visitable(){};
+        virtual void accept(VisitorBase& visitor) = 0;
+        virtual std::string toString() const = 0;
+    };
 #Acyclic
 Acyclic Visitor base is the pure abstract empty class Visitor
 for all Visitables, no matter to which familiy of Visitables
@@ -15,18 +28,5 @@ of `accept(Visitor&)`.
     public:
         virtual ~Visitable(){};
         virtual void accept(Visitor& visitor) = 0;
-        virtual std::string toString() const = 0;
-    };
-#Cyclic
-Cyclic Visitor base declare an operation `virtual void visit(ElementType&)` for each type of element
-that all Visitors want to visit and therefore must be accepted by `void Visitable::accept(CyclicVisitor&)`.
-Visitables  are generated
-
-    template<class VisitorBase>
-    class Visitable
-    {
-     public:
-        virtual ~Visitable(){};
-        virtual void accept(VisitorBase& visitor) = 0;
         virtual std::string toString() const = 0;
     };
