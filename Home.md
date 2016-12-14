@@ -3,7 +3,7 @@ Purpose of this framework is to define a **Single Point of Decision** **(SPoD)**
 for all general properties of a visitor implementation. This means, you can change
 the properties of your visitors and your visitables at one point in your code
 without changing any other part but you must recompile your classes depending 
-on the Repository.
+on their Repository.
 
 You will find the complete example in folder DemoApplication and a brief introduction in [Example](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/CyclicAcyclicExample).
 
