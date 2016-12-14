@@ -37,8 +37,8 @@ The "template method" is the method `accept(VisitorBase& )`. A hook method is th
 		visitor.visit(*(This()->getVisitable()) );
 	}
     protected:
-	// Muss überschrieben werden wenn ConcreteVisitable und
-	// VisitableImplementation nicht übereinstimmen (siehe Adapter)
+	// must be redefined if ConcreteVisitable and
+	// VisitableImplementation differ i.e. see Adapter
 	ConcreteVisitable* getVisitable() {
 		return static_cast<ConcreteVisitable*>(this);
 	}
