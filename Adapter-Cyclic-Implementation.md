@@ -48,9 +48,9 @@ the repository is created: `using VisitableAdapter = `.
 	    ConstReturnType getVisitable() const { return this->get(); }
 
 	    std::string toString() const {
-		std::string message("CyclicAdapter::");
-		message += this->getVisitable()->toString();
-		return message;
+		    std::string message("CyclicAdapter::");
+		    message += this->getVisitable()->toString();
+		    return message;
 	    }
         };
     } //namespace
