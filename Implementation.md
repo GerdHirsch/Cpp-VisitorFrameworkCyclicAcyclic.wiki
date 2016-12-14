@@ -5,4 +5,6 @@
 
 [VisitorBase Cyclic Implementation](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/VisitorBase-Cyclic-Implementation)
 
+[VisitableImpl Cyclic Implementation](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/VisitableImpl-Cyclic-Implementation)
+
 [Typelist](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Typelist)
