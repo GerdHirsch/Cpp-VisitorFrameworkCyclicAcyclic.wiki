@@ -18,7 +18,7 @@ use an
 
 ## and define a Repository:
 
-    //shortcut for CyclicAcyclicRepository
+    //CAR = shortcut for CyclicAcyclicRepository
     //namespace CAR = VisitorFramework::Cyclic;
     namespace CAR = VisitorFramework::Acyclic;
 
