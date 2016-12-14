@@ -1,6 +1,10 @@
 In the following, there is a brief overview of the `Cyclci::Repository`. The `Acyclic::Repository` is similar regarding the
 types and names defined in these templates. 
 
+`Visitor` is the base class of all Visitors of a 
+[instantiated Repository](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-which-Types-to-visit). A more detailed discussion can be found in 
+[Cyclic VisitorBase](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/VisitorBase-Cyclic-Implementation).
+
 `VisitorBase` is the type to inherit from, if you want your `visitor`s to visit all `Visitable`s in the list `class ...Visitables`.
 
 `visits<..>` is the type to inherit from, if you want your `visitor`s to visit only the `Visitable`s in the list `class ...ToVisit`.
