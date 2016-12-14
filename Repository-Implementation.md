@@ -38,7 +38,10 @@ A more detailed description can be found in
         : visits<ToVisit...>{};
 
 The `Visitable` delegates to `Cyclic::Visitable<VisitorBase> see
-[Visitor & Visitable](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitor-&-Visitable)
+[Visitor & Visitable](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitor-&-Visitable).
+The `VisitableImpl<..>`delegates to `Cyclic::VisitableImpl<..>` see
+[VisitableImpl](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/VisitableImpl-Cyclic-Implementation).
+
     //=================================================================
     // Visitables
     //=================================================================
