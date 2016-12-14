@@ -3,7 +3,9 @@ and Adapters for NonVisitable types.
 For this purpose it needs to know the types to be visited and their properties, storing it and forward the properties to its inner templates.
 
 It is the "Facade" to the different templates in the namespaces Cyclic and Acyclic.
+Switch between different implementations by choosing `Cyclic::Repository` or `Acyclic::Repository`.
 
+    namespace Cyclic{
     template<class LoggingPolicy, class BaseKind_, class ...Visitables>
     struct Repository{
     //=================================================================
@@ -44,4 +46,5 @@ It is the "Facade" to the different templates in the namespaces Cyclic and Acycl
         template<class Adaptee>
         using AdapterByReference =
     };
+    } // end namespace
 
