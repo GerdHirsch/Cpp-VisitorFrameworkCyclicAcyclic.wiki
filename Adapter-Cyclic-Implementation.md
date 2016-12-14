@@ -38,19 +38,19 @@ the repository is created: `using VisitableAdapter = `.
 		    VisitableAdapter<Adaptee, StoragePolicy, LoggingPolicy, VisitorBase>>,
 	    StoragePolicy
     {
-	using StorageType = typename StoragePolicy::StorageType;
-	using ReturnType = typename StoragePolicy::ReturnType;
-	using ConstReturnType = typename StoragePolicy::ConstReturnType;
+	    using StorageType = typename StoragePolicy::StorageType;
+	    using ReturnType = typename StoragePolicy::ReturnType;
+	    using ConstReturnType = typename StoragePolicy::ConstReturnType;
 
-	VisitableAdapter(StorageType element): StoragePolicy(element){}
+	    VisitableAdapter(StorageType element): StoragePolicy(element){}
 
-	ReturnType getVisitable() { return this->get(); }
-	ConstReturnType getVisitable() const { return this->get(); }
+	    ReturnType getVisitable() { return this->get(); }
+	    ConstReturnType getVisitable() const { return this->get(); }
 
-	std::string toString() const {
+	    std::string toString() const {
 		std::string message("CyclicAdapter::");
 		message += this->getVisitable()->toString();
 		return message;
-	}
-    };
-    }
+	    }
+        };
+    } //namespace
