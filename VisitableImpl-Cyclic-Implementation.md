@@ -1,9 +1,10 @@
-The Repository generates the application specific visitor base 
-with the parameters, the repository is created: `using Visitor = `.
+The Repository generates the application specific visitable base 
+with the parameters, the repository is created: `using VisitableImpl = `.
 
     
     template<class LoggingPolicy, class BaseKind_, class ...Visitables>
     struct Repository{
+    using VisitorBase = ...
     ...
 	//=================================================================
 	// Visitables
@@ -16,7 +17,9 @@ with the parameters, the repository is created: `using Visitor = `.
     ...
     };
 [`Cyclic::Visitable<VisitorBase>`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitor-&-Visitable)
-is the baseclass of all visitables of a familiy.
+is the baseclass of all visitables of a familiy accepting `VisitorBase`.
+
+The implementation `Cyclic::VisitableImpl<..>` is based on the **template method pattern** of the "Gang of Four".
 
     template
 	<
