@@ -4,7 +4,7 @@ It is the single point of decision **(SPoD)** to choose the properties you want 
 The technique  used is a **template as a Repository of properties** which provide an unique and easy to use API to the different templates in the namespaces `Cyclic` and `Acyclic`.
 
 The `Repository` generates basetypes for `Visitors` and `Visitables` to inherit from,
-and Adapters for NonVisitable types.
+and ready to use Adapters for NonVisitable types.
 For this purpose it needs to know the types to be visited and their properties, storing it and forward the properties to its inner templates.
 
 Here the
