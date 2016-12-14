@@ -15,4 +15,6 @@ For example, `MyVisitor : visits<typelist>` can be used with a typelist, because
     
 Both implementations of `visits` delegates their implementations to their base class. The specialization to the primary and the primary template to `VisitorBase` thereby discarding the list in case of the cyclic `Repository`.
 
-`Typelist` is very useful and often used i.e. by `Repository` of the framework.
+`Typelist` is very useful and often used i.e. by 
+[`Repository`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-which-Types-to-visit) 
+of the framework.
