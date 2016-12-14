@@ -10,7 +10,7 @@ A more detailed discussion can be found in
 `VisitorBase` is the type to inherit from, if you want your `Visitor`s to visit all `Visitable`s in the list `class ...Visitables`.
 
 `visits<..>` is the type to inherit from for acyclic Visitors, if you want your `visitor`s to visit only the `Visitable`s in the list `class ...ToVisit`.
-The syntax `MyVisitor : Repository::visits<typelist>` for cyclic visitors 
+The syntax   `MyVisitor : Repository::visits<typelist>` for cyclic visitors 
 just disposes the list and delegates to Visitor as it can be seen below.
 
     namespace Cyclic{
