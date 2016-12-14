@@ -43,6 +43,7 @@ It can be used to define Pointers or Smartpointers to Visitables: `std::shared_p
 
 The `VisitableImpl<..>`delegates to `Cyclic::VisitableImpl<..>` see
 [VisitableImpl](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/VisitableImpl-Cyclic-Implementation).
+It provides the infrastructure for the visitor pattern i.e. the implementation for the method `accept(VisitorBase&)`.
 
     //=================================================================
     // Visitables
