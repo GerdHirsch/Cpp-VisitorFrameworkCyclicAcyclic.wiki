@@ -4,4 +4,4 @@ The Example can be found in folder DemoApplication/VisitorApplication.
 This is a Tour through the minimal activities to be done with the framework to implement your own 
 visitables and visitors.
 
-Start here: [Single Point of Decision](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-which-Types-to-visit)
+Start here: **[SPoD](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-which-Types-to-visit)**
