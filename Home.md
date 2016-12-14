@@ -1,10 +1,10 @@
 #Purpose
-Purpose of this framework is to define a single point of decision (SPOD)
+Purpose of this framework is to define a **single point of decision** **(SPOD)**
 for all general properties of a visitor implementation.
 
-You will find an Example in DemoApplication and a brief introduction in [CyclicAcyclicExample](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/CyclicAcyclicExample).
+You will find an Example in folder DemoApplication and a brief introduction in [CyclicAcyclicExample](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/CyclicAcyclicExample).
 
-##General Properties to be defined 
+##General Properties to be defined for visitors
 This is a Framework for the Visitor Pattern to switch 
 
 between Cyclic/Acyclic Visitors
