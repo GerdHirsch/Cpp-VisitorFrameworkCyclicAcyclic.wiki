@@ -1,4 +1,9 @@
-The Repository 
+The Repository generates the application specific visitor base 
+with the parameters, the repository is created: `using Visitor = `.
+This is an alias for the switch between abstract and default implementations
+for `visit(..)`.
+
+
     template<class LoggingPolicy, class BaseKind_, class ...Visitables>
     struct Repository{
 
