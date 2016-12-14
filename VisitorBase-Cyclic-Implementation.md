@@ -12,6 +12,7 @@ with the parameters, the repository is created: `using Visitor = `.
     };
 `Cyclic::SwitchBaseKind` is the switch between abstract and default implementations
 for `visit(..)` which are generated via the inner `template implementsVisitor<Visitables...>`.
+The inner template delegates to a template in `namespace Cyclic` `InheritFrom...`.
 
     namespace Cyclic{
     template<class LoggingPolicy_, class = BaseKind::Abstract>
