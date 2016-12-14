@@ -53,3 +53,4 @@ The "template method" is the method `accept(VisitorBase& )`. A hook method is th
 		return static_cast<VisitableImplementation const*>(this);
 	}
     };
+`This()` gives access to the specialization. A call `This()->getVisitable()` chooses the method from `VisitableImplementation`.
