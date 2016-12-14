@@ -1,5 +1,7 @@
 The Repository generates the application specific visitor base 
 with the parameters, the repository is created: `using Visitor = `.
+The syntax `MyVisitor : Repository::visits<typelist>` for cyclic visitors 
+just disposes the list and delegates to Visitor.
 
     template<class LoggingPolicy, class BaseKind_, class ...Visitables>
     struct Repository{
