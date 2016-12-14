@@ -1,4 +1,4 @@
-Typelist is a non defined template, just to specialize another template: 
+Typelist is a non defined template, just to specialize another templates: 
 
     template<class ...Types>
     struct Typelist;
