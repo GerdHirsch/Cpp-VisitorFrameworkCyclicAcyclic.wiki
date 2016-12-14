@@ -30,8 +30,8 @@ for `visit(..)` which are generated via the inner `template implementsVisitor<Vi
 	: public InheritFromAbstract<Rest...>{
     public:
         virtual void visit(ToVisit& v) = 0;
-
-        using InheritFromAbstract<Rest...>::visit;
+        using base_type = InheritFromAbstract<Rest...>; 
+        using base_type::visit;
     };
     template<class ToVisit>
     struct InheritFromAbstract<ToVisit>
