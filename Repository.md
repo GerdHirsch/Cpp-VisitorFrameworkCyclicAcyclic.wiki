@@ -1,4 +1,4 @@
-The Repository is the "Facade" to the different templates in the namespaces Cyclic and Acyclic.
+The Repository is the "Facade" (GoF) to the different templates in the namespaces Cyclic and Acyclic.
 
 It is the single point of decision **(SPoD)** to choose the properties you want for your implementation.
 The technique  used is a **template as a Repository of properties** which provide an unique and easy to use API to the different templates in the namespaces `Cyclic` and `Acyclic`.
