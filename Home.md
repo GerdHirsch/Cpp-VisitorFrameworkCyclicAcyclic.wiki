@@ -19,5 +19,5 @@ between different DefaultPolicies for Visitor::visit(..) and Visitables::accept(
 and provides Adapters for NonVisitables with different StoragePolicies (ByReference, ByWeakpointer as Defaults)
 
 ##hooks
-Application spezific template spezialization is used to realize spezific Logging
+Application specific template specialization is used to realize specific Logging
 for Elements and Adapters
