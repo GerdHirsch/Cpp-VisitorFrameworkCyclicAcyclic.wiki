@@ -34,8 +34,8 @@ they belong to.
         virtual ~Visitor(){}
         virtual std::string toString() const = 0;
     };
-class Visitor is just needed to declare the signature
-of `accept(Visitor&)`.
+`class Visitor` is just needed to declare the signature
+of `accept(Visitor&)` in the base class of all `Visitables`.
 
     class Visitable
     {
