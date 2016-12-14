@@ -36,6 +36,9 @@ A more detailed description can be found in
         struct visits<VisitorFramework::Typelist<ToVisit...>>
         // delegates to primary DRY Principle
         : visits<ToVisit...>{};
+
+The `Visitable` delegates to `Cyclic::Visitable<VisitorBase> see
+[Visitor & Visitable](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitor-&-Visitable)
     //=================================================================
     // Visitables
     //=================================================================
