@@ -17,7 +17,7 @@ use an
 [Adapter](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitable-Adapters).
 
 ## and define (instantiate) a Repository:
-with the properties you want your Implementations have
+with the properties you want your Implementations to have
 
     //CAR = shortcut for CyclicAcyclicRepository
     //namespace CAR = VisitorFramework::Cyclic;
