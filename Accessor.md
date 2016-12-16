@@ -19,9 +19,9 @@ To give special access to the visitors, a Visitable can define an inner `class A
     };
 Acyclic Visitors inherit protected from these `Accessor`s and therefore are able to use the static interface inside of the `visit(..)` methods, no matter whether the type inherits from `Repository::VisitableImpl<..>` or not.
 
-class DemoVisitor23 : public Repository::visits<E2, E3, NonVisitableWithAccessor>
-{
-public:
+    class DemoVisitor23 : public Repository::visits<E2, E3, NonVisitableWithAccessor>
+    {
+    public:
 	void visit(E2& v) {}
 	void visit(E3& v) {}
 	void visit(NonVisitableWithAccessor& v) {
@@ -32,4 +32,4 @@ public:
 	}
 	std::string toString() const override { return "DemoVisitor23"; }
 
-};
+    };
