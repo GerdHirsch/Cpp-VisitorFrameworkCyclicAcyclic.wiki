@@ -21,3 +21,7 @@ and provides Adapters for NonVisitables with different StoragePolicies (ByRefere
 ##hooks
 Application specific template specialization is used to realize specific Logging
 for Elements and Adapters
+
+inner class Visitable::Accessor to access private Visitable elements.
+see [Accessor](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Accessor)
+
