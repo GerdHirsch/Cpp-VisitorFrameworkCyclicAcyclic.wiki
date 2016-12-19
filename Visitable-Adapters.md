@@ -24,8 +24,8 @@ for convenience, but you can also specify your own
     NonVisitable nv;
     auto pNV = std::make_shared<NonVisitable>();
     ...
-    visitables.push_back(SharedPointer(new AdapterReference<NonVisitable>(nv)));
-    visitables.push_back(SharedPointer(new AdapterWeak<NonVisitable>(pNV)));
+    visitables.push_back(Visitable(new AdapterReference<NonVisitable>(nv)));
+    visitables.push_back(Visitable(new AdapterWeak<NonVisitable>(pNV)));
     ...
     demoRunVisitor(visitor, visitables);
 see also: [Application](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Application),
