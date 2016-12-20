@@ -19,6 +19,6 @@ Types that don't inherit from your Repository, like `NonVisitable` below can be 
     };
   
 
-see also SwitchCyclicAcyclicVisitables.h 
+see also [SwitchCyclicAcyclicVisitables.h ](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/blob/master/DemoApplication/VisitorApplication/src/SwitchCyclicAcyclicVisitables.h)
 
 [next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitors)  
