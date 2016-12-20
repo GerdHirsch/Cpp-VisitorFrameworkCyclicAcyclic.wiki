@@ -1,6 +1,6 @@
 #Purpose
 Purpose of this framework is to define a **Single Point of Decision** **(SPoD)**
-for all general properties of a visitor implementation. This means, you can change
+for all **general properties of a visitor** implementation. This means, you can change
 the properties of your visitors and your visitables at one point in your code
 without changing any other part but you must recompile your classes depending 
 on their Repository.
