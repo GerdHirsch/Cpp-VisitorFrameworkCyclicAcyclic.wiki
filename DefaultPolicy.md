@@ -15,11 +15,11 @@ There are some `DefaultPolicies` defined in DefaultPolicy.h
     };
     struct StdOutLoggingPolicy{ /* method signatures as above */ };
     }
-logAccepted/logNotAccepted is called from Acyclic Visitable accept
+logAccepted/logNotAccepted is called from Acyclic Visitable accept.
+
 logNotVisited is called from the default visit method, if a visitor don't implement a visit method with the matching signature.
+
 logInvalidVisitable is called from accept of an Adapter with a StoragePolicy Weakpointer, if the Weakpointer is expired.
-
-
 
 You can define your own DefaultPolicy and delegate the function calls to Element specific Functions, choosen at
 compile-time, cause the concrete type is known inside of the function.
