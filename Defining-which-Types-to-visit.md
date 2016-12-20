@@ -40,6 +40,6 @@ switch betwenn different [`BaseKind`](https://github.com/GerdHirsch/Cpp-VisitorF
 
 You can also specifiy a comma separated list of types as an argument instead of `typelist`.
 
-see also DemoApplication VisitorApplication/src/SwitchCyclicAcyclicRepository.h
+see also [SwitchCyclicAcyclicRepository.h](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/blob/master/DemoApplication/VisitorApplication/src/SwitchCyclicAcyclicRepository.h)
 
 [next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitables)
