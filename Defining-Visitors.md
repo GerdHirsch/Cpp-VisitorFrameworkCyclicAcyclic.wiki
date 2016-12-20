@@ -14,7 +14,7 @@ with the types you want to visit:
         void visit(E1& v) {
             std::cout << toString() << "::visit(" << v.toString() << ")" << std::endl;
         }
-	void visit(NonVisitable& v) {
+        void visit(NonVisitable& v) {
             std::cout << toString() << "::visit(" << v.toString() << ")" << std::endl;
         }
     //void visit(E2& v) {
