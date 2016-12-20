@@ -29,5 +29,6 @@ for convenience, but you can also specify your own
     ...
     demoRunVisitor(visitor, visitables);
 see also: [Application](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Application),
-demoSwitchCyclicAcyclic.cpp  and 
+[demoSwitchCyclicAcyclic.cpp](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/blob/master/DemoApplication/VisitorApplication/src/DemoSwitchCyclicAcyclic.cpp)
+and 
 [`demoRunVisitors`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Run-Visitors)
