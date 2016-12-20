@@ -10,6 +10,8 @@ There are some `DefaultPolicies` defined in DefaultPolicy.h
         static void logNotVisited(Visitable const& visitable, Visitor const& visitor){}
         template<class Visitable, class Visitor>
         static void logAccepted(Visitable const& visitable, Visitor const& visitor){}
+	template<class Visitable, class Visitor>
+	static void logInvalidVisitable(Visitable const& visitable, Visitor const& visitor){}
     };
     struct StdOutLoggingPolicy{ /* method signatures as above */ };
     }
