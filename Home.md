@@ -7,7 +7,7 @@ on their Repository.
 
 You will find the complete example in folder 
 [DemoApplication](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/tree/master/DemoApplication/VisitorApplication/src),
-the [Output](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/blob/master/DemoApplication/VisitorApplication/Output.txt)
+with an [Output](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/blob/master/DemoApplication/VisitorApplication/Output.txt)
 of the application 
 and a brief introduction in [Example](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/CyclicAcyclicExample).
 
