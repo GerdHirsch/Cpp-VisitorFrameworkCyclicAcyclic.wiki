@@ -5,7 +5,9 @@ the properties of your visitors and your visitables at one point in your code
 without changing any other part but you must recompile your classes depending 
 on their Repository.
 
-You will find the complete example in folder DemoApplication and a brief introduction in [Example](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/CyclicAcyclicExample).
+You will find the complete example in folder 
+[DemoApplication](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/tree/master/DemoApplication/VisitorApplication/src) 
+and a brief introduction in [Example](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/CyclicAcyclicExample).
 
 ##General Properties to be defined for visitors
 This is a Framework for the Visitor Pattern to switch 
