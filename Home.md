@@ -5,6 +5,9 @@ the properties of your visitors and your visitables at one point in your code
 without changing any other part but you must recompile your classes depending 
 on their Repository.
 
+##Net Effect
+your classes don't have to be derived from any base class, just adapt it and extend it noninvasive with the ability to be visited
+
 You will find the complete example in folder 
 [DemoApplication](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/tree/master/DemoApplication/VisitorApplication/src),
 with an [Output](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/blob/master/DemoApplication/VisitorApplication/Output.txt)
