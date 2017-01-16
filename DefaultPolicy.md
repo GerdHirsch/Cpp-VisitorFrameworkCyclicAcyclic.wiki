@@ -15,7 +15,7 @@ There are some `DefaultPolicies` defined in DefaultPolicy.h
     };
     struct StdOutLoggingPolicy{ /* method signatures as above */ };
     }
-`logAccepted/logNotAccepted` is called from `Visitable::accept`, `logNotAccepted` from an `Acyclic::Visitable::accept`, if the Visitor don't implement the type specific VisitorInterface.
+`logAccepted` is called from `Visitable::accept`, `logNotAccepted` from an `Acyclic::Visitable::accept`, if the Visitor don't implement the type specific VisitorInterface.
 
 `logNotVisited` is called from the default `Visitor::visit` method, if a visitor don't implement a visit method with the matching signature.
 
