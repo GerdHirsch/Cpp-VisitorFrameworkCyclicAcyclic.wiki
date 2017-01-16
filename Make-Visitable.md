@@ -5,7 +5,7 @@ with your classes and a Factory<Repository> to do the following:
 
 	Visitables visitables;
 
-	NonVisitable nv;
+	NonVisitable nv; 
 	auto pU = std::make_unique<NonVisitable>();
 	auto pS = std::make_shared<int>(42);
 
