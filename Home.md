@@ -34,3 +34,8 @@ for Elements and Adapters
 inner class Visitable::Accessor to access private Visitable elements.
 see [Accessor](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Accessor)
 
+##tests
+tests are written with 
+[CUTE](http://cute-test.com/) 
+and can be found in 
+[VisitorTestCute](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/tree/master/VisitorTestCute)
