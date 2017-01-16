@@ -1,19 +1,9 @@
 Extend your classes non invasiv with the property "Visitable"
+You need a
+[Repository](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Make-Visitable-Repository) 
+and a Factory to do this.
 
-    using typelist = VisitorFramework::Typelist< NonVisitable, int, double>;
 
-    //CAR = CyclicAcyclicRepository
-    namespace CAR = VisitorFramework::Cyclic;
-    using Repository = CAR::Repository
-    <
-        VisitorFramework::StdOutLoggingPolicy,
-        BaseKind::Default,
-        typelist
-    >;
-    using Factory = VisitorFramework::VisitableFactory<Repository>;
-
-    using Visitable = std::shared_ptr<Repository::Visitable>;
-    using Visitables = std::vector<Visitable>;
 	Visitables visitables;
 
 	NonVisitable nv;
