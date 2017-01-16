@@ -18,6 +18,14 @@ Types that don't inherit from your Repository, like `NonVisitable` below can be 
         std::string toString() const { return "NonVisitable"; }
     };
   
+If you want to inherit from a "Visitable" like `E1` above, choose the following syntax:
+
+    class E2 : public Repository::VisitableImpl<E2, E1>
+    {
+    public:
+        std::string toString() const { return "E2"; }
+    };
+The second argument to `VisitableImpl<..>` must be a type of `Visitable`.
 
 see also [SwitchCyclicAcyclicVisitables.h ](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/blob/master/DemoApplication/VisitorApplication/src/SwitchCyclicAcyclicVisitables.h)
 
