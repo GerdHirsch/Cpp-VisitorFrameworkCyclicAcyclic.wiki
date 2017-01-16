@@ -6,8 +6,11 @@ There are some `DefaultPolicies` defined in DefaultPolicy.h
     struct EmptyLoggingPolicy{
         template<class Visitable, class Visitor>
         static void logNotAccepted(Visitable const& visitable, Visitor const& visitor){/*empty*/}
+
+        //is used in default visit(..) of a Visitor
         template<class Visitable, class Visitor>
         static void logNotVisited(Visitable const& visitable, Visitor const& visitor){}
+
         template<class Visitable, class Visitor>
         static void logAccepted(Visitable const& visitable, Visitor const& visitor){}
         template<class Visitable, class Visitor>
