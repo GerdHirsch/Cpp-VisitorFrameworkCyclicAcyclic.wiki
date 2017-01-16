@@ -1,4 +1,4 @@
-This is the Repository for the
+This is definition of the Repository and the Factory for the
 [Example](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Make-Visitable).
 
     using typelist = VisitorFramework::Typelist< NonVisitable, int, double>;
