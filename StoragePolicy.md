@@ -1,4 +1,5 @@
-Non visitable types can be adapted by an adapter. There are many ways to manage these objects. With a StoragePolicy, the user is able to define it's own way. The VisitorFramework provides two StoragePolicies in header StoragePolicies.h.
+Non visitable types can be adapted by an adapter. There are many ways to manage these objects. With a StoragePolicy, the user is able to define it's own way. The VisitorFramework provides different StoragePolicies in header 
+[`StoragePolicies.h`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/blob/master/VisitorFramework/include/Visitor/StoragePolicies.h).
 
     namespace VisitorFramework{
     template<class Adaptee>
