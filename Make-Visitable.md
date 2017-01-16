@@ -1,8 +1,7 @@
-Extend your classes non invasiv with the property "Visitable"
-You need a
+Extend your classes non invasiv with the property "Visitable".
+All what you need is a 
 [Repository](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Make-Visitable-Repository) 
-and a Factory to do this.
-
+with your classes and a Factory<Repository> to do the following:
 
 	Visitables visitables;
 
