@@ -10,5 +10,4 @@ Extend your classes non invasiv with the property "Visitable"
         BaseKind::Default,
         typelist
     >;
-
     using Factory = VisitorFramework::VisitableFactory<Repository>;
