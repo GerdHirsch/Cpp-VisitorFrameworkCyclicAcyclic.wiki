@@ -12,7 +12,8 @@ with an [Output](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic
 of the application 
 and a brief introduction in [Example](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/CyclicAcyclicExample).
 ##Net Effect
-Your classes don't have to be derived from any base class, just adapt it and extend it noninvasive with the ability to be visited.
+Your classes don't have to be derived from any base class, just adapt it and extend it noninvasive with the ability to be visited as shown 
+[here](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Make-Visitable).
 
 
 ##General Properties to be defined for visitors
