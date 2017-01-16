@@ -6,6 +6,8 @@ There are three kinds of Adapters predefined in the
 for convenience, but you can also specify your own
 [`StoragePolicy`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/StoragePolicy).
 
+But the most suitable way is to use a [Factory](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Make-Visitable).
+
     #include "NonVisitable.h"
     #include "MyRepository.h"
 
