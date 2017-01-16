@@ -26,5 +26,5 @@ with your classes and a Factory<Repository> to do the following:
 	demoRunVisitor(visitor, visitables);
 
 you will find further information in
-[DemoVisitor](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Demo-Visitor) and here
+[DemoVisitor](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Demo-Visitor) and in
 [demoRunVisitor](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Run-Visitors)
