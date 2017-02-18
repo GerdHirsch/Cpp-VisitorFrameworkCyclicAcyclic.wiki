@@ -5,7 +5,7 @@ The Application defines the aliases `Visitable` and
 defines some objects and runs the 
 [`visitor`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitors) 
 against the 
-[`visitables`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitables)
+[`visitable`s](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitables)
 in the container `visitables`.
  
     using Visitable = std::shared_ptr<Repository::Visitable>;
