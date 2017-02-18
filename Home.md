@@ -25,7 +25,7 @@ between default and abstract implementation of Visitor::visit
 
 between different DefaultPolicies for Visitor::visit(..) and Visitables::accept(..)
 
-and provides Adapters for NonVisitables with different StoragePolicies (ByReference, ByWeakpointer as Defaults)
+and provides Adapters for NonVisitables with different StoragePolicies (by value, by reference, by std::weak_ptr and by std::unique_ptr as Defaults)
 
 ##hooks
 Application specific template specialization is used to realize specific Logging
