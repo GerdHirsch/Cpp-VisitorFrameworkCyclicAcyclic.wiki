@@ -2,7 +2,7 @@
 
 To define a Visitor you 
 can either use `visits<typelist>` to inherit from or specify a list of types `visits<E1, E2, NonVisitable>`
-with the types you want to visit:
+with the types you want to visit. The list must be a subset of the types of your `Repository` otherwise, the type can not be visited.
 
     #include "MyRepository.h"
 
