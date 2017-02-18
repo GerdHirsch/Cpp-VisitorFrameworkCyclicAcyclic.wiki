@@ -1,6 +1,6 @@
 In the following, there is a brief overview of the `Cyclci::Repository`. The `Acyclic::Repository` is similar regarding the
 types and names defined in these templates. 
-
+## Visitors
 `Visitor` is the base class of all Visitors of a 
 [instantiated Repository](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-which-Types-to-visit). 
 It delegates its usage to `Cyclic::SwitchBaseKind<..>::template implementsVisitor<Visitables...>`.
@@ -37,6 +37,7 @@ A more detailed description can be found in
         // delegates to primary DRY Principle
         : visits<ToVisit...>{};
 
+## Visitables
 The `Visitable` delegates to `Cyclic::Visitable<VisitorBase>` see
 [Visitor & Visitable](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitor-&-Visitable).
 It can be used to define Pointers or Smartpointers to Visitables: `std::shared_ptr<Repository::Visitable>`.
