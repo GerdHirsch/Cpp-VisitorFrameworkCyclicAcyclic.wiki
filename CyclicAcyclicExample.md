@@ -5,4 +5,4 @@ The Example can be found in folder
 This is a Tour through the minimal activities to be done with the framework to implement your own 
 visitables and visitors.
 
-Start here: **[SPoD](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-which-Types-to-visit)**
+Start here: **[step One SPoD](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-which-Types-to-visit)**
