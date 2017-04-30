@@ -1,6 +1,6 @@
 [next](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitable-Adapters)
 
-The Application defines the aliases `Visitable` and 
+The Application below defines the aliases `Visitable` and 
 `Visitables`, 
 defines some objects and runs the 
 [`visitor`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitors) 
