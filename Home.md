@@ -16,7 +16,7 @@ Your classes don't have to be derived from any base class, just adapt it and ext
 [here](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Make-Visitable).
 
 
-##General Properties to be defined for visitors
+## General Properties to be defined for visitors
 This is a Framework for the Visitor Pattern to switch 
 
 between Cyclic/Acyclic Visitors
@@ -27,14 +27,14 @@ between different **DefaultPolicies** for Visitor::visit(..) and Visitables::acc
 
 and provides **Adapters** for NonVisitables with different **StoragePolicies** (by value, by reference, by std::weak_ptr and by std::unique_ptr as Defaults)
 
-##hooks
+## hooks
 Application specific template specialization is used to realize specific Logging
 for Elements and Adapters
 
 inner class Visitable::Accessor to access private Visitable elements.
 see [Accessor](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Accessor)
 
-##tests
+## tests
 tests are written with 
 [CUTE](http://cute-test.com/) 
 and can be found in 
