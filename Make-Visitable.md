@@ -26,6 +26,8 @@ to do the following:
 
 	demoRunVisitor(visitor, visitables);
 
+As you can see, it's possible to visit even build-in types with the framework.
+
 you will find further information in
 [DemoVisitor](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Demo-Visitor) and in
 [demoRunVisitor](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Run-Visitors)
