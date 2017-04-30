@@ -17,4 +17,5 @@ The used Visitor for the
 
     };
 
-Note: `VisitorFramework::toString(v)` calls either v.toString() or prints the type-info name.
+Note: `VisitorFramework::toString(v)` calls either `v.toString()` or prints the type-info name
+with `typeid(v).name()`.
