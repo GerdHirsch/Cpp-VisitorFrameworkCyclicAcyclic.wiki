@@ -1,5 +1,5 @@
 This is the definition of the Repository and the Factory of the
-[Example](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Make-Visitable).
+[NonVisitableExample](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Make-Visitable).
 
     using typelist = VisitorFramework::Typelist< NonVisitable, int, double>;
 
