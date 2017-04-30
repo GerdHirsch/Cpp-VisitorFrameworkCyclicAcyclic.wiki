@@ -1,5 +1,5 @@
 The used Visitor for the 
-[Example](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Make-Visitable).
+[NonVisitableExample](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Make-Visitable).
    
     class DemoVisitor : public Repository::visits<typelist>{
     public:
