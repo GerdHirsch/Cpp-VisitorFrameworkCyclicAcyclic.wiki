@@ -1,4 +1,4 @@
-In the following, there is a brief overview of the `Cyclci::Repository`. The `Acyclic::Repository` is similar regarding the
+In the following, there is a brief overview of the `Cyclic::Repository`. The `Acyclic::Repository` is similar regarding the
 types and names defined in these templates. 
 ## Visitors
 `Visitor` is the base class of all Visitors of a 
