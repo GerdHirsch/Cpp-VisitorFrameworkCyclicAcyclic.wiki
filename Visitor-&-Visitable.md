@@ -1,4 +1,4 @@
-#Cyclic
+# Cyclic
 Cyclic Visitor base declares an operation `virtual void visit(ElementType&)` for each type of element
 that all Visitors want to visit and therefore must be accepted by 
 
@@ -25,7 +25,7 @@ a Visitor with it's help, the application specific type is injected into the fra
     };
 
 
-#Acyclic
+# Acyclic
 Acyclic Visitor base is the pure abstract empty class Visitor
 be accepted by all Visitables, no matter to which familiy of Visitables
 they belong to.
