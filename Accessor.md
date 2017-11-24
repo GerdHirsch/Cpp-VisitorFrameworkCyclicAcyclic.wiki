@@ -2,6 +2,7 @@ To give special access to the visitors, a Visitable can define an inner `class A
 
     class NonVisitableWithAccessor{
     public:
+        using this_type = NonVisitableWithAccessor;
 
         std::string toString() const {...}
 
