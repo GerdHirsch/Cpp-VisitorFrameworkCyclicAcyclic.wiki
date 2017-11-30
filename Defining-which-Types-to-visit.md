@@ -30,13 +30,13 @@ with the properties you want your Implementations to have
       typelist                              // the types you want to visit
     >;
 
-switch betwenn cyclic and acyclic by exchanging `namespace CAR = `.
+switch between cyclic and acyclic by exchanging `namespace CAR = `.
 
-switch betwenn different types of 
+switch between different types of 
 [DefaultPolicies](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/DefaultPolicy)
 by choosing the one you want
 
-switch betwenn different [`BaseKind`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/BaseKind) by choosing `BaseKind::Abstract` or `BaseKind::Default`
+switch between different [`BaseKind`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/BaseKind) by choosing `BaseKind::Abstract` or `BaseKind::Default`
 
 You can also specifiy a comma separated list of types as an argument instead of `typelist`.
 
