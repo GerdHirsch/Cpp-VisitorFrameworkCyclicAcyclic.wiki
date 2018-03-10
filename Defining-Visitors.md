@@ -22,6 +22,9 @@ with the types you want to visit. The list must be a subset of the types of your
     //}
     };
 
+Constraints to Visitors: it´s not allowed to store Visitables out of the scope of the corresponding visit method. 
+Using Visitable v outside is undefined behaviour, the references may dangle.
+
 If you use an acyclic Visitor, your Visitor inherits only the VisitorInterfaces of the specified types in the list
 of `Repository::visits<...>`.
 
