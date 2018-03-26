@@ -1,4 +1,4 @@
-To give special access to the visitors, a Visitable can define an inner `class Accessor{...};`
+To give special access to the visitors, a type can define an inner `class Accessor{...};`
 
     class NonVisitableWithAccessor{
     public:
