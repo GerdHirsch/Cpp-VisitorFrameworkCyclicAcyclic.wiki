@@ -2,10 +2,7 @@ To give special access to the visitors, a type can define an inner `class Access
 
     class NonVisitableWithAccessor{
     public:
-        using this_type = NonVisitableWithAccessor;
-
-        std::string toString() const {...}
-
+        ...
         class Accessor{
         protected:
             static void setData(this_type& This, std::string data){
