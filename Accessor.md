@@ -18,7 +18,8 @@ To give special access to the visitors, a Visitable can define an inner `class A
     private:
         std::string data;
     };
-Visitors inherit protected from these `Accessor`s and therefore are able to use the static interface inside of the `visit(..)` methods, no matter whether the type inherits from `Repository::VisitableImpl<..>` or not.
+Visitors inherit protected from these `Accessor`s and therefore are able to use the static interface inside of the `visit(..)` methods, no matter whether the type inherits from `Repository::VisitableImpl<..>` or not. The type has to be named `Accessor` by convention. `using Accessor = ...` ist needed because of name ambiguity of e.g. `setData(...)` 
+
 
     class DemoVisitor23 : public Repository::visits<E2, E3, NonVisitableWithAccessor>
     {
@@ -26,12 +27,10 @@ Visitors inherit protected from these `Accessor`s and therefore are able to use 
         	void visit(E2& v);
 	        void visit(E3& v);
         	void visit(NonVisitableWithAccessor& v) {
-	        	using Accessor = NonVisitableWithAccessor::Accessor;
 		        std::cout << toString() << "::visit(" << VisitorFramework::toString(v) << ")" << std::endl;
-         		std::cout << this->Accessor::getData(v) << std::endl;
-         	 	this->Accessor::setData(v, "DemoVisitor23::Data");
-         	 	std::cout << this->Accessor::getData(v) << std::endl;
+         		std::cout << this->getData(v) << std::endl;
+         	 	this->setData(v, "DemoVisitor23::Data");
+         	 	std::cout << this->getData(v) << std::endl;
          	}	    
-                std::string toString() const override { return "DemoVisitor23"; }
-
+        	std::string toString() const override { return "DemoVisitor23"; }
     };
