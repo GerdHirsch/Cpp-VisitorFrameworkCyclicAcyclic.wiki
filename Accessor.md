@@ -24,7 +24,6 @@ Visitors inherit protected from these `Accessor`s and therefore are able to use 
         	void visit(E2& v);
 	        void visit(E3& v);
         	void visit(NonVisitableWithAccessor& v) {
-		        std::cout << toString() << "::visit(" << VisitorFramework::toString(v) << ")" << std::endl;
 		        using Accessor = NonVisitableWithAccessor::Accessor;
          		std::cout << this->Accessor::getData(v) << std::endl;
          	 	this->Accessor::setData(v, "DemoVisitor23::Data");
