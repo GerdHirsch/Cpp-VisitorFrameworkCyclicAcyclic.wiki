@@ -18,7 +18,7 @@ To give special access to the visitors, a type can define an inner `class Access
     private:
         std::string data;
     };
-Visitors inherit protected from these `Accessor`s and therefore are able to use the static interface inside of the `visit(..)` methods, no matter whether the type inherits from `Repository::VisitableImpl<..>` or not. The type has to be named `Accessor` by convention. `using Accessor = ...` ist needed because of name ambiguity of e.g. `setData(...)` 
+Visitors inherit protected from these `Accessor`s and therefore are able to use the static protected interface inside of the `visit(..)` methods, no matter whether the type inherits from `Repository::VisitableImpl<..>` or not. The type has to be named `Accessor` by convention. `using Accessor = ...` ist needed because of name ambiguity of e.g. `setData(...)` 
 
 
     class DemoVisitor23 : public Repository::visits<E2, E3, NonVisitableWithAccessor>
