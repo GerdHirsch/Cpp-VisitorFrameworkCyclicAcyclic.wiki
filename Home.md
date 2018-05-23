@@ -19,7 +19,7 @@ Your classes don't have to be derived from any base class, just adapt it and ext
 ## General Properties to be defined for visitors
 This is a Framework for the Visitor Pattern to switch 
 
-between Cyclic/Acyclic Visitors
+between Cyclic/Acyclic [Visitors](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Visitor-Pattern)
 
 between **default** and **abstract** implementation of Visitor::visit  
 
