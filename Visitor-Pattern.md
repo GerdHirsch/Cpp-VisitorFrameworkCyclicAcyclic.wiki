@@ -1,0 +1,1 @@
+![Acyclic Visitor](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/blob/master/VisitorFramework/images/VisitorAcyclicAdapterCDStructure.png)
