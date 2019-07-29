@@ -4,7 +4,7 @@ It is the single point of decision **(SPoD)** to choose the properties you want 
 The technique  used is a **template as a Repository of properties** which provide an unique and easy to use API to the different templates in the namespaces `Cyclic` and `Acyclic`.
 
 The `Repository` generates basetypes for
-[`Visitors`] (https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitors)
+[`Visitors`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitors)
 and 
 [`Visitables`](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki/Defining-Visitables)
 to inherit from,
